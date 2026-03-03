@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1772534380.88628 "c:/Users/miche/Desktop/GitRepositories/MPC/Relazione/Relazione.tex" "Relazione.pdf" "Relazione" 1772534383.85546 0
+["pdflatex"] 1772538795.87392 "c:/Users/miche/Desktop/GitRepositories/MPC/Relazione/Relazione.tex" "Relazione.pdf" "Relazione" 1772538798.39827 0
   "C:/Users/miche/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1770491073 81088 29d6fa367ac022d1b69251d68c0742e6 ""
   "C:/Users/miche/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1200.pk" 1770033035 14064 0dd1e18056a1b81f55877a7c38fe3cb1 ""
   "C:/Users/miche/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1770363235 688 37338d6ab346c2f1466b29e195316aa4 ""
@@ -15,6 +15,8 @@
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/symbols/msbm10.tfm" 1233951854 908 2921f8a10601f252058503cc6570e581 ""
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/symbols/msbm7.tfm" 1233951854 940 228d6584342e91276bf566bcf9716b83 ""
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmbx12.tfm" 1136765053 1324 c910af8c371558dc20f2d7822f66fe64 ""
+  "C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmbx6.tfm" 1136765053 1344 8a0be4fe4d376203000810ad4dc81558 ""
+  "C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmbx8.tfm" 1136765053 1332 1fde11373e221473104d6cc5993f046e ""
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmex10.tfm" 1136765053 992 662f679a0b3d2d53c1b94050fdaa3f50 ""
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmmi12.tfm" 1136765053 1524 4414a8315f39513458b80dfc63bff03a ""
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmmi6.tfm" 1136765053 1512 f21f83efb36853c0b70002322c1ab3ad ""
@@ -115,10 +117,11 @@
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/tex/latex/translations/translations.sty" 1644048522 44247 2188b95d0ee74e31eca4d316263c58a7 ""
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/miche/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "Relazione.aux" 1772534383 21057 81a8fe6381c7e252b741a76556ae5e3a "pdflatex"
-  "Relazione.tex" 1772534377 12980 792efb0eea36c169c808ce2321d58d10 ""
-  "Relazione.toc" 1772534383 3571 eb9246088f7c0f62d17a74bba602df42 "pdflatex"
-  "c:/Users/miche/Desktop/GitRepositories/MPC/Relazione/Relazione.tex" 1772534377 12980 792efb0eea36c169c808ce2321d58d10 ""
+  "Relazione.aux" 1772538798 20563 d3de9432b652e9758527ede4f17e97df "pdflatex"
+  "Relazione.tex" 1772538791 14357 c7f7628f9fa7306eb96b161113a27671 ""
+  "Relazione.toc" 1772538798 3454 37502e5e7e265b4a94be154913ebe91f "pdflatex"
+  "c:/Users/miche/Desktop/GitRepositories/MPC/Relazione/Relazione.tex" 1772538791 14357 c7f7628f9fa7306eb96b161113a27671 ""
+  "immagini/Cap3/IndipModel.png" 1772537752 16524 bb696195a6fc65bd7c643246b6cf2632 ""
   "immagini/logo_unisa.png" 1770629499 174923 26ca9767cd2ef0359d0f45c08a279e85 ""
   (generated)
   "Relazione.aux"

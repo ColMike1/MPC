@@ -23,6 +23,7 @@
 \usepackage{commath}
 \usepackage{booktabs}
 \usepackage{verbatim}
+
 \let\oldbackslash\\
 \renewcommand{\\}{\oldbackslash[12pt]}
 
@@ -189,6 +190,7 @@ ottimo $\Delta \underrightarrow{u}_{k}$. Seguendo la strategia del \textit{Reced
 
     \begin{equation}
     \underrightarrow{\tilde{y}}_{k+1} = H \Delta \underrightarrow{\tilde{u}}_{k} + P \Delta \underleftarrow{\tilde{u}}_{k-1} + Q \underleftarrow{\tilde{y}}_{k}
+    \label{pred_tfilt}
     \end{equation}
 
     con 
@@ -198,24 +200,25 @@ ottimo $\Delta \underrightarrow{u}_{k}$. Seguendo la strategia del \textit{Reced
         \item $\Delta \underrightarrow{\tilde{u}}_{k} = \frac{\Delta \underrightarrow{u}_{k}}{T(z)}$ 
     \end{itemize}
     Dovendo esprimere le uscite future $\underrightarrow{y}_{k+1}$ in funzione delle variazioni degli ingressi futuri $\underrightarrow{\Delta u}_{k}$, c'è bisogno di 
-    manipolare algebricamente la precedente equazione.
-
-    \subsubsection{Struttura algebrica e variabili filtrate}
+    manipolare algebricamente la precedente equazione. 
     
-    Per comprendere come il Filtro T operi concretamente sulle sequenze temporali, è utile osservare la sua traduzione in forma matriciale lungo 
-    l'orizzonte di predizione. Si consideri, a scopo illustrativo, un filtro del primo ordine $T(z) = 1 + t_1 z^{-1}$ e un orizzonte di soli due passi ($n_y = 2$).
-     La relazione nel dominio del tempo tra l'uscita reale $y$ e quella filtrata $\tilde{y}$ è definita come:
-     \begin{equation}
-        y_k = \tilde{y}k + t_1 \tilde{y}_{k-1}
+    A tale scopo si consideri un filtro del primo ordine $T(z) = 1 + t_1 z^{-1}$ e un orizzonte di soli due passi ($n_y = 2$).
+    La relazione nel dominio del tempo tra l'uscita reale $y$ e quella filtrata $\tilde{y}$ è definita come:
+    \begin{equation}
+        y_k = \tilde{y}_k + t_1 \tilde{y}_{k-1}
     \end{equation}
     
     Estendendo tale relazione per i passi futuri $k+1$ e $k+2$, si ottiene il sistema:
-    
+
+
+
     \begin{itemize}
-        \item $y_{k+1} = \tilde{y}_{k+1} + t_1 \tilde{y}_k$
+        \item $y_{k+1} = \tilde{y}_{k+1} + t_1 \tilde{y}_k$ 
         \item $y_{k+2} = \tilde{y}_{k+2} + t_1 \tilde{y}_{k+1}$
     \end{itemize}
+
     In forma matriciale, questa relazione corrisponde a:
+
     \begin{equation}
         \begin{bmatrix}
              y_{k+1} \\ y_{k+2} 
@@ -236,20 +239,80 @@ ottimo $\Delta \underrightarrow{u}_{k}$. Seguendo la strategia del \textit{Reced
     \tilde{y}_k
 \end{equation}
 
-
+Da qui, ricavando $\underrightarrow{\tilde{y}}_{k+1}$ si ha:
 
 $$\underrightarrow{\tilde{y}}_{k+1} = C_T^{-1} (\underrightarrow{y}_{k+1} - H_T \underleftarrow{\tilde{y}}_k)$$
 
+Nello stesso identico modo si può ricavare:
+
+$$\Delta\underrightarrow{\tilde{u}}_{k} = C_T^{-1} (\Delta\underrightarrow{u}_{k} - H_T \Delta\underleftarrow{\tilde{u}}_{k-1})$$
+
+Sostituendo $\underrightarrow{\tilde{y}}_{k+1}$ e $\Delta\underrightarrow{\tilde{u}}_{k}$ nell'equazione \ref{pred_tfilt} e isolando $\underrightarrow{y}_{k+1}$ si ottiene:
+
+\begin{equation}
+\underrightarrow{y}_{k+1} = H \Delta \underrightarrow{{u}}_{k} + \tilde{P} \Delta \underleftarrow{\tilde{u}}_{k-1} + \tilde{Q} \underleftarrow{\tilde{y}}_{k}
+\end{equation}
+
+Questa sarà l'equazione usata per minimizzare la funzione di costo $J$.
 
 
-Dalla (2.60) si evince chiaramente il ruolo dei due operatori matriciali:\begin{itemize}\item \textbf{$C_T$}: è una matrice triangolare inferiore che modella l'interazione tra i valori filtrati futuri e quelli reali; la sua invertibilità è sempre garantita dalla presenza di elementi unitari sulla diagonale principale.\item \textbf{$H_T$}: rappresenta la memoria del filtro, ovvero l'influenza dei campioni filtrati passati ($\tilde{y}_k$) sulle evoluzioni future del sistema.\end{itemize}Questa scomposizione algebrica permette di "estrarre" le componenti pulite dai segnali rumorosi attraverso l'operazione di inversione $\underrightarrow{\tilde{y}}_{k+1} = C_T^{-1} (\underrightarrow{y}_{k+1} - H_T \underleftarrow{\tilde{y}}_k)$. Sostituendo tale relazione nell'equazione di predizione standard, si giunge alla formulazione finale (2.62), che consente di calcolare la traiettoria dell'uscita reale utilizzando esclusivamente dati precedentemente filtrati, garantendo così una elevata robustezza ai disturbi stocastici.
+
+
+
+\subsection{Modello Indipendente}
+    
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{immagini/Cap3/IndipModel.png} 
+\end{figure}
+
+
+La predizione futura con modello indipendente fa uso della simulazione del modello del processo in parallelo con il processo stesso
+L'idea sta nel catturare la differenza tra l'uscita del processo, che può essere affetto da rumore, e l'uscita del modello che non lo è.
+
+
+
+In primo luogo, si definisce l'evoluzione del modello nominale ($\mathbf{y}_m$), ovvero una simulazione interna che non riceve feedback 
+dalle misure reali e descrive il comportamento ideale del sistema:
+\begin{equation}
+    \underrightarrow{y}_m(k+1) = H\Delta\underrightarrow{u}_k + P\Delta\underleftarrow{u}_{k-1} + Q\underleftarrow{y}_m(k)
+    \label{eq:2.76}
+\end{equation}
+
+In secondo luogo, si introduce il termine di disturbo o bias ($d_k$), definito come la discrepanza tra la misura effettiva del sensore
+ $y_p(k)$ e l'uscita del modello nominale allo stesso istante:
+ 
+ \begin{equation}
+    d_k = y_p(k) - y_m(k)
+\end{equation}
+
+Assumendo che tale disturbo rimanga costante lungo l'orizzonte di predizione, la relazione tra l'uscita futura del processo reale e quella del 
+modello nominale può essere espressa come:
+
+\begin{equation}
+    \underrightarrow{y}_p(k+1) = \underrightarrow{y}_m(k+1) + Ld_k
+    \label{eq:2.77}
+\end{equation}
+
+dove $L$ è un vettore unitario (o una matrice di guadagno) che propaga il bias attuale su tutti i passi futuri.Infine, sostituendo la dinamica nominale della
+\eqref{eq:2.76} all'interno della \eqref{eq:2.77}, si giunge all'equazione di predizione del processo reale utilizzata dal controllore:
+
+\begin{equation}
+    \underrightarrow{y}_p(k+1) = \underbrace{H\Delta\underrightarrow{u}_k + P\Delta\underleftarrow{u}_{k-1} + Q\underleftarrow{y}_m(k)}_{\text{Evoluzione Nominale}} + \underbrace{Ld_k}_{\text{Correzione Bias}}
+\end{equation}
 
 
 
 
 
-    \subsection{Modello Indipendente}
-    .....
+
+
+
+
+
+    
+
+
     \subsection{Selezione dei parametri di controllo per il progetto}
     .....
 
