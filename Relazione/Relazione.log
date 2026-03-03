@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.7.22)  3 MAR 2026 12:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.7.22)  3 MAR 2026 14:03
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -494,60 +494,84 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 
 [1
 
-{C:/Users/miche/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./immagini/logo_unisa.png>] (Relazione.toc)
+{C:/Users/miche/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./immagini/logo_unisa.png>] (Relazione.toc
+
+[2
+
+])
 \tf@toc=\write3
 \openout3 = `Relazione.toc'.
 
 
 
-[2
+[3]
+
+[4
 
 ]
-
-[3
-
-]
-
-[4]
 
 [5]
 
 [6]
 
 [7]
-<immagini/Cap3/IndipModel.png, id=126, 471.26062pt x 274.77657pt>
+
+[8]
+<immagini/Cap3/IndipModel.png, id=134, 471.26062pt x 274.77657pt>
 File: immagini/Cap3/IndipModel.png Graphic file (type png)
 <use immagini/Cap3/IndipModel.png>
 Package pdftex.def Info: immagini/Cap3/IndipModel.png  used on input line 266.
 (pdftex.def)             Requested size: 272.99881pt x 159.17764pt.
 
 
-[8 <./immagini/Cap3/IndipModel.png>]
-
-[9]
+[9 <./immagini/Cap3/IndipModel.png>]
 
 [10]
 
-[11]
+Package caption Warning: \label without proper reference on input line 340.
+See the caption package documentation for explanation.
 
-[12] (Relazione.aux)
+
+LaTeX Warning: Reference `fig:riseTimeMotors' on page 11 undefined on input line 337.
+
+<immagini/Cap3/RiseTime_motori.png, id=156, 1272.25313pt x 659.46375pt>
+File: immagini/Cap3/RiseTime_motori.png Graphic file (type png)
+<use immagini/Cap3/RiseTime_motori.png>
+Package pdftex.def Info: immagini/Cap3/RiseTime_motori.png  used on input line 341.
+(pdftex.def)             Requested size: 272.99881pt x 141.50018pt.
+
+
+[11 <./immagini/Cap3/RiseTime_motori.png>]
+
+[12]
+
+[13]
+
+[14] (Relazione.aux)
  ***********
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-07-11>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
  ) 
 Here is how much of TeX's memory you used:
- 18715 strings out of 468149
- 347662 string characters out of 5431082
- 749747 words of memory out of 5000000
- 47046 multiletter control sequences out of 15000+600000
+ 18730 strings out of 468149
+ 348041 string characters out of 5431082
+ 749854 words of memory out of 5000000
+ 47056 multiletter control sequences out of 15000+600000
  635464 words of font info for 72 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 89i,20n,93p,853b,1108s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\miche\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Relazione.pdf (12 pages, 354884 bytes).
+ 89i,20n,93p,853b,1206s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\miche\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
+Output written on Relazione.pdf (14 pages, 429184 bytes).
 PDF statistics:
- 324 PDF objects out of 1000 (max. 8388607)
- 65 named destinations out of 1000 (max. 500000)
- 275 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 358 PDF objects out of 1000 (max. 8388607)
+ 70 named destinations out of 1000 (max. 500000)
+ 296 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -315,12 +315,50 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
 
 
+    \subsection{Selezione dei parametri di controllo per il progetto}
+    
+    Come specificato nel Capitolo 2, le funzioni di trasferimento dei motori sono le seguenti:
 
+    \begin{itemize}
+        \item $G_{mrk}(s) =\frac{6.8}{1 + 0.07s}$
+        
+        \item 
+         $G_{mi}(s) = 6,667/(1 + 0,07s)$
+    \end{itemize}
+
+    \subsubsection{Scelta Periodo di campionamento Td}
+
+    Dato che il controllo predittivo utilizza modelli discreti, è necessario individuare il corretto periodo di campionamento che offra un buon
+    compromesso tra affidabilità e carico computazionale. Considerando il tempo di salita $t_r$, il periodo di campionamento è stato scelto in modo 
+    da essere compreso nel seguente range:
+
+    $$\frac{t_r}{10} \leq T_d \leq \frac{t_r}{4}$$
+
+    In figura \ref{fig:riseTimeMotors} sono visualizzati i tempi di salita di entrambi i motori, da cui si nota essere identici e pari $0.154$, quindi si ha che
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{immagini/Cap3/RiseTime_motori.png}
+        \label{fig:riseTimeMotors}
+    \end{figure}
+    
+    il tempo di $T_d$ deve valere tra $$0.0154 \leq T_d \leq 0.0385$$
+
+    A tale scopo si è scelto come periodo di campionamento $T_d$ il valore $0.01$.
+
+    Le funzioni di trasferimento dei motori discretizzate con periodo di campionamento $T_d$ con modalità $Tustin$ sono le seguenti:
+
+    \begin{itemize}
+        \item $G_{mrk}(z) =\frac{0.4533 + 0.4533z^{-1}}{1 - 0.8667z^{-1}} $
+        \item $G_{mi}(z) = \frac{0.4445 + 0.4445z^{-1}}{1 - 0.8667z^{-1}}$
+    \end{itemize}
+
+
+    \subsubsection{ny, nu, Wy, Wu}
     
 
 
-    \subsection{Selezione dei parametri di controllo per il progetto}
-    .....
+
 
     \newpage
     \section{Hands on: Modellazione gerarchia di controllo}
