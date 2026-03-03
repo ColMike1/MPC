@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.7.22)  3 MAR 2026 14:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.7.22)  3 MAR 2026 16:02
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -494,21 +494,22 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 
 [1
 
-{C:/Users/miche/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./immagini/logo_unisa.png>] (Relazione.toc
-
-[2
-
-])
+{C:/Users/miche/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./immagini/logo_unisa.png>]
+No file Relazione.toc.
 \tf@toc=\write3
 \openout3 = `Relazione.toc'.
 
 
 
-[3]
-
-[4
+[2
 
 ]
+
+[3
+
+]
+
+[4]
 
 [5]
 
@@ -516,38 +517,130 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 
 [7]
 
-[8]
-<immagini/Cap3/IndipModel.png, id=134, 471.26062pt x 274.77657pt>
+LaTeX Warning: Reference `pred_tfilt' on page 8 undefined on input line 250.
+
+<immagini/Cap3/IndipModel.png, id=69, 471.26062pt x 274.77657pt>
 File: immagini/Cap3/IndipModel.png Graphic file (type png)
 <use immagini/Cap3/IndipModel.png>
 Package pdftex.def Info: immagini/Cap3/IndipModel.png  used on input line 266.
 (pdftex.def)             Requested size: 272.99881pt x 159.17764pt.
 
 
-[9 <./immagini/Cap3/IndipModel.png>]
+[8 <./immagini/Cap3/IndipModel.png>]
 
-[10]
-
-Package caption Warning: \label without proper reference on input line 342.
-See the caption package documentation for explanation.
+LaTeX Warning: Reference `eq:2.76' on page 9 undefined on input line 298.
 
 
-LaTeX Warning: Reference `fig:riseTimeMotors' on page 11 undefined on input line 337.
+LaTeX Warning: Reference `eq:2.77' on page 9 undefined on input line 298.
 
-<immagini/Cap3/RiseTime_motori.png, id=156, 1272.25313pt x 659.46375pt>
+
+
+[9]
+
+LaTeX Warning: Reference `fig:riseTimeMotors' on page 10 undefined on input line 335.
+
+<immagini/Cap3/RiseTime_motori.png, id=90, 1272.25313pt x 659.46375pt>
 File: immagini/Cap3/RiseTime_motori.png Graphic file (type png)
 <use immagini/Cap3/RiseTime_motori.png>
-Package pdftex.def Info: immagini/Cap3/RiseTime_motori.png  used on input line 341.
+Package pdftex.def Info: immagini/Cap3/RiseTime_motori.png  used on input line 339.
 (pdftex.def)             Requested size: 272.99881pt x 141.50018pt.
 
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 357.
 
-[11 <./immagini/Cap3/RiseTime_motori.png>]
 
-[12]
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\lambda' on input line 357.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 357.
+
+
+Overfull \hbox (20.14348pt too wide) in paragraph at lines 366--367
+[] []\OT1/cmr/bx/n/12 Fil-tro T[] \OT1/cmr/m/n/12 At-tra-ver-so il fi-le di si-mu-la-zio-ne $\OML/cmm/m/it/12 mpc[]simulate[]tfilt[]noconstraints\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 :::\OT1/cmr/m/n/12 )$
+ []
+
+
+
+[10 <./immagini/Cap3/RiseTime_motori.png>]
+<Immagini/Cap3/mi_tfilter_simulation_out.png, id=101, 1181.16281pt x 645.91313pt>
+File: Immagini/Cap3/mi_tfilter_simulation_out.png Graphic file (type png)
+<use Immagini/Cap3/mi_tfilter_simulation_out.png>
+Package pdftex.def Info: Immagini/Cap3/mi_tfilter_simulation_out.png  used on input line 378.
+(pdftex.def)             Requested size: 350.99762pt x 191.93239pt.
+<Immagini/Cap3/mi_tfilter_simulation_in.png, id=102, 1175.14032pt x 640.64343pt>
+File: Immagini/Cap3/mi_tfilter_simulation_in.png Graphic file (type png)
+<use Immagini/Cap3/mi_tfilter_simulation_in.png>
+Package pdftex.def Info: Immagini/Cap3/mi_tfilter_simulation_in.png  used on input line 394.
+(pdftex.def)             Requested size: 350.99762pt x 191.34404pt.
+
+
+[11 <./Immagini/Cap3/mi_tfilter_simulation_out.png>]
+<Immagini/Cap3/mrk_tfilter_simulation_out.png, id=111, 1189.44376pt x 654.94687pt>
+File: Immagini/Cap3/mrk_tfilter_simulation_out.png Graphic file (type png)
+<use Immagini/Cap3/mrk_tfilter_simulation_out.png>
+Package pdftex.def Info: Immagini/Cap3/mrk_tfilter_simulation_out.png  used on input line 411.
+(pdftex.def)             Requested size: 350.99762pt x 193.26761pt.
+
+
+[12 <./Immagini/Cap3/mi_tfilter_simulation_in.png> <./Immagini/Cap3/mrk_tfilter_simulation_out.png>]
+File: Immagini/Cap3/mi_tfilter_simulation_in.png Graphic file (type png)
+<use Immagini/Cap3/mi_tfilter_simulation_in.png>
+Package pdftex.def Info: Immagini/Cap3/mi_tfilter_simulation_in.png  used on input line 426.
+(pdftex.def)             Requested size: 350.99762pt x 191.34404pt.
+
+Overfull \hbox (100.65181pt too wide) in paragraph at lines 437--438
+[] []\OT1/cmr/bx/n/12 Mo-del-lo In-di-pen-den-te[] \OT1/cmr/m/n/12 At-tra-ver-so il fi-le di si-mu-la-zio-ne $\OML/cmm/m/it/12 imgpc[]tf[]simulate[]noconstraints\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 :::\OT1/cmr/m/n/12 )$
+ []
+
+<Immagini/Cap3/mi_indipModel_out.png, id=121, 1182.66844pt x 639.89063pt>
+File: Immagini/Cap3/mi_indipModel_out.png Graphic file (type png)
+<use Immagini/Cap3/mi_indipModel_out.png>
+Package pdftex.def Info: Immagini/Cap3/mi_indipModel_out.png  used on input line 450.
+(pdftex.def)             Requested size: 350.99762pt x 189.90848pt.
+
 
 [13]
+<Immagini/Cap3/mi_indipModel_in.png, id=130, 1182.66844pt x 647.41875pt>
+File: Immagini/Cap3/mi_indipModel_in.png Graphic file (type png)
+<use Immagini/Cap3/mi_indipModel_in.png>
+Package pdftex.def Info: Immagini/Cap3/mi_indipModel_in.png  used on input line 464.
+(pdftex.def)             Requested size: 350.99762pt x 192.14268pt.
 
-[14] (Relazione.aux)
+
+[14 <./Immagini/Cap3/mi_indipModel_out.png> <./Immagini/Cap3/mi_indipModel_in.png>]
+
+LaTeX Warning: File `Immagini/Cap3/mrk_indipModel_out.png' not found on input line 482.
+
+
+c:/Users/miche/Desktop/GitRepositories/MPC/Relazione/Relazione.tex:482: Package pdftex.def Error: File `Immagini/Cap3/mrk_indipModel_out.png' not found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.482 ...th]{Immagini/Cap3/mrk_indipModel_out.png}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<Immagini/Cap3/mrk_inipModel_in.png, id=139, 1179.65718pt x 648.92438pt>
+File: Immagini/Cap3/mrk_inipModel_in.png Graphic file (type png)
+<use Immagini/Cap3/mrk_inipModel_in.png>
+Package pdftex.def Info: Immagini/Cap3/mrk_inipModel_in.png  used on input line 496.
+(pdftex.def)             Requested size: 350.99762pt x 193.08463pt.
+
+
+[15]
+
+[16 <./Immagini/Cap3/mrk_inipModel_in.png>]
+
+[17]
+
+[18]
+
+[19] (Relazione.aux)
  ***********
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-07-11>
@@ -556,19 +649,22 @@ L3 programming layer <2025-07-11>
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
  ) 
 Here is how much of TeX's memory you used:
- 18730 strings out of 468149
- 348041 string characters out of 5431082
- 749854 words of memory out of 5000000
- 47056 multiletter control sequences out of 15000+600000
- 635464 words of font info for 72 fonts, out of 8000000 for 9000
+ 18826 strings out of 468149
+ 351610 string characters out of 5431082
+ 749621 words of memory out of 5000000
+ 47134 multiletter control sequences out of 15000+600000
+ 635633 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 89i,20n,93p,853b,1206s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\miche\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Relazione.pdf (14 pages, 429184 bytes).
+ 89i,20n,93p,1433b,1108s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\miche\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
+Output written on Relazione.pdf (19 pages, 751922 bytes).
 PDF statistics:
- 358 PDF objects out of 1000 (max. 8388607)
- 70 named destinations out of 1000 (max. 500000)
- 296 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 374 PDF objects out of 1000 (max. 8388607)
+ 89 named destinations out of 1000 (max. 500000)
+ 326 words of extra memory for PDF output out of 10000 (max. 10000000)
 
