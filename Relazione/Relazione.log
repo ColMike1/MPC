@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.2.27)  3 MAR 2026 15:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.2.27)  3 MAR 2026 19:08
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -599,21 +599,20 @@ Package pdftex.def Info: immagini/Cap1/traccia.png  used on input line 76.
 <immagini/Cap1/Motore.png, id=96, 234.8775pt x 197.98969pt>
 File: immagini/Cap1/Motore.png Graphic file (type png)
 <use immagini/Cap1/Motore.png>
-Package pdftex.def Info: immagini/Cap1/Motore.png  used on input line 84.
+Package pdftex.def Info: immagini/Cap1/Motore.png  used on input line 85.
 (pdftex.def)             Requested size: 117.00119pt x 98.62602pt.
 <immagini/Cap1/Ruota.jpg, id=97, 963.6pt x 1284.8pt>
 File: immagini/Cap1/Ruota.jpg Graphic file (type jpg)
 <use immagini/Cap1/Ruota.jpg>
-Package pdftex.def Info: immagini/Cap1/Ruota.jpg  used on input line 89.
+Package pdftex.def Info: immagini/Cap1/Ruota.jpg  used on input line 91.
 (pdftex.def)             Requested size: 117.00119pt x 155.99255pt.
  [4
 
- <./immagini/Cap1/traccia.png> <./immagini/Cap1/Motore.png> <./immagini/Cap1/Ru
-ota.jpg>]
+ <./immagini/Cap1/traccia.png> <./immagini/Cap1/Motore.png>]
 <immagini/Cap1/Driver.png, id=108, 319.94531pt x 283.0575pt>
 File: immagini/Cap1/Driver.png Graphic file (type png)
 <use immagini/Cap1/Driver.png>
-Package pdftex.def Info: immagini/Cap1/Driver.png  used on input line 99.
+Package pdftex.def Info: immagini/Cap1/Driver.png  used on input line 98.
 (pdftex.def)             Requested size: 117.00119pt x 103.51164pt.
 <immagini/Cap1/STM32.png, id=109, 213.04594pt x 250.68657pt>
 File: immagini/Cap1/STM32.png Graphic file (type png)
@@ -623,42 +622,104 @@ Package pdftex.def Info: immagini/Cap1/STM32.png  used on input line 104.
 <immagini/Cap1/STM+Driver.png, id=110, 208.52907pt x 277.78781pt>
 File: immagini/Cap1/STM+Driver.png Graphic file (type png)
 <use immagini/Cap1/STM+Driver.png>
-Package pdftex.def Info: immagini/Cap1/STM+Driver.png  used on input line 105.
+Package pdftex.def Info: immagini/Cap1/STM+Driver.png  used on input line 106.
 (pdftex.def)             Requested size: 117.00119pt x 155.86104pt.
 
-Overfull \hbox (32.08441pt too wide) in paragraph at lines 101--106
+Overfull \hbox (32.08441pt too wide) in paragraph at lines 101--108
 []\OT1/cmr/bx/n/12 Scheda di svi-lup-po: \OT1/cmr/m/n/12 ^^Re sta-ta uti-liz-za
 -ta una sche-da NU-CLEO STM32F401RE
  []
 
-<immagini/Cap1/CubeMX.jpeg, id=111, 661.47125pt x 618.31pt>
+[5 <./immagini/Cap1/Ruota.jpg> <./immagini/Cap1/Driver.png>]
+<immagini/Cap1/CubeMX.jpeg, id=118, 661.47125pt x 618.31pt>
 File: immagini/Cap1/CubeMX.jpeg Graphic file (type jpg)
 <use immagini/Cap1/CubeMX.jpeg>
-Package pdftex.def Info: immagini/Cap1/CubeMX.jpeg  used on input line 118.
+Package pdftex.def Info: immagini/Cap1/CubeMX.jpeg  used on input line 120.
 (pdftex.def)             Requested size: 195.0pt x 182.26778pt.
-[5 <./immagini/Cap1/Driver.png> <./immagini/Cap1/STM32.png> <./immagini/Cap1/ST
-M+Driver.png>] [6 <./immagini/Cap1/CubeMX.jpeg>] [7] [8] [9] [10]
-<immagini/Cap3/IndipModel.png, id=160, 471.26062pt x 274.77657pt>
+ [6 <./immagini/Cap1/STM32.png> <./immagini/Cap1/STM+Driver.png>] [7 <./immagin
+i/Cap1/CubeMX.jpeg>]
+<immagini/Cap2/Speed_Mrk.png, id=133, 1110.39844pt x 715.92468pt>
+File: immagini/Cap2/Speed_Mrk.png Graphic file (type png)
+<use immagini/Cap2/Speed_Mrk.png>
+Package pdftex.def Info: immagini/Cap2/Speed_Mrk.png  used on input line 139.
+(pdftex.def)             Requested size: 272.99881pt x 176.00937pt.
+<immagini/Cap2/Tau_Mrk.png, id=134, 1129.97156pt x 711.4078pt>
+File: immagini/Cap2/Tau_Mrk.png Graphic file (type png)
+<use immagini/Cap2/Tau_Mrk.png>
+Package pdftex.def Info: immagini/Cap2/Tau_Mrk.png  used on input line 145.
+(pdftex.def)             Requested size: 272.99881pt x 171.8703pt.
+ [8 <./immagini/Cap2/Speed_Mrk.png>]
+<immagini/Cap2/Speed_Mi.png, id=142, 1121.69063pt x 716.6775pt>
+File: immagini/Cap2/Speed_Mi.png Graphic file (type png)
+<use immagini/Cap2/Speed_Mi.png>
+Package pdftex.def Info: immagini/Cap2/Speed_Mi.png  used on input line 154.
+(pdftex.def)             Requested size: 272.99881pt x 174.42288pt.
+ [9 <./immagini/Cap2/Tau_Mrk.png> <./immagini/Cap2/Speed_Mi.png>] [10] [11] [12
+] [13]
+<immagini/Cap3/IndipModel.png, id=183, 471.26062pt x 274.77657pt>
 File: immagini/Cap3/IndipModel.png Graphic file (type png)
 <use immagini/Cap3/IndipModel.png>
-Package pdftex.def Info: immagini/Cap3/IndipModel.png  used on input line 339.
+Package pdftex.def Info: immagini/Cap3/IndipModel.png  used on input line 344.
 (pdftex.def)             Requested size: 272.99881pt x 159.17764pt.
- [11 <./immagini/Cap3/IndipModel.png>] [12]
+ [14 <./immagini/Cap3/IndipModel.png>] [15]
 
-Package caption Warning: \label without proper reference on input line 415.
+Package caption Warning: \label without proper reference on input line 421.
 See the caption package documentation for explanation.
 
 
-LaTeX Warning: Reference `fig:riseTimeMotors' on page 13 undefined on input lin
-e 410.
+LaTeX Warning: Reference `fig:riseTimeMotors' on page 16 undefined on input lin
+e 416.
 
-<immagini/Cap3/RiseTime_motori.png, id=182, 1272.25313pt x 659.46375pt>
+<immagini/Cap3/RiseTime_motori.png, id=205, 1272.25313pt x 659.46375pt>
 File: immagini/Cap3/RiseTime_motori.png Graphic file (type png)
 <use immagini/Cap3/RiseTime_motori.png>
 Package pdftex.def Info: immagini/Cap3/RiseTime_motori.png  used on input line 
-414.
+420.
 (pdftex.def)             Requested size: 272.99881pt x 141.50018pt.
-[13 <./immagini/Cap3/RiseTime_motori.png>] [14] [15] [16] (Relazione.aux)
+[16 <./immagini/Cap3/RiseTime_motori.png>] [17] [18] [19]
+File: immagini/Cap1/CubeMX.jpeg Graphic file (type jpg)
+<use immagini/Cap1/CubeMX.jpeg>
+Package pdftex.def Info: immagini/Cap1/CubeMX.jpeg  used on input line 478.
+(pdftex.def)             Requested size: 195.0pt x 182.26778pt.
+<immagini/Cap5/Speed_T-filtro.png, id=227, 1047.915pt x 711.4078pt>
+File: immagini/Cap5/Speed_T-filtro.png Graphic file (type png)
+<use immagini/Cap5/Speed_T-filtro.png>
+Package pdftex.def Info: immagini/Cap5/Speed_T-filtro.png  used on input line 4
+91.
+(pdftex.def)             Requested size: 195.0pt x 132.37909pt.
+<immagini/Cap5/u_MPC_T-filtro.png, id=228, 1070.49937pt x 710.655pt>
+File: immagini/Cap5/u_MPC_T-filtro.png Graphic file (type png)
+<use immagini/Cap5/u_MPC_T-filtro.png>
+Package pdftex.def Info: immagini/Cap5/u_MPC_T-filtro.png  used on input line 4
+93.
+(pdftex.def)             Requested size: 195.0pt x 129.45218pt.
+<immagini/Cap5/U_Integrale_T-filtro.png, id=229, 1042.64531pt x 714.41907pt>
+File: immagini/Cap5/U_Integrale_T-filtro.png Graphic file (type png)
+<use immagini/Cap5/U_Integrale_T-filtro.png>
+Package pdftex.def Info: immagini/Cap5/U_Integrale_T-filtro.png  used on input 
+line 495.
+(pdftex.def)             Requested size: 195.0pt x 133.6044pt.
+ [20]
+<immagini/Cap5/Speed_IM.png, id=235, 1055.44313pt x 716.6775pt>
+File: immagini/Cap5/Speed_IM.png Graphic file (type png)
+<use immagini/Cap5/Speed_IM.png>
+Package pdftex.def Info: immagini/Cap5/Speed_IM.png  used on input line 502.
+(pdftex.def)             Requested size: 195.0pt x 132.4083pt.
+<immagini/Cap5/u_MPC_IM.png, id=236, 1056.94875pt x 712.91344pt>
+File: immagini/Cap5/u_MPC_IM.png Graphic file (type png)
+<use immagini/Cap5/u_MPC_IM.png>
+Package pdftex.def Info: immagini/Cap5/u_MPC_IM.png  used on input line 504.
+(pdftex.def)             Requested size: 195.0pt x 131.52794pt.
+<immagini/Cap5/U_Integrale_IM.png, id=237, 1105.12875pt x 715.92468pt>
+File: immagini/Cap5/U_Integrale_IM.png Graphic file (type png)
+<use immagini/Cap5/U_Integrale_IM.png>
+Package pdftex.def Info: immagini/Cap5/U_Integrale_IM.png  used on input line 5
+06.
+(pdftex.def)             Requested size: 195.0pt x 126.31555pt.
+ [21 <./immagini/Cap5/Speed_T-filtro.png> <./immagini/Cap5/u_MPC_T-filtro.png> 
+<./immagini/Cap5/U_Integrale_T-filtro.png>] [22 <./immagini/Cap5/Speed_IM.png> 
+<./immagini/Cap5/u_MPC_IM.png> <./immagini/Cap5/U_Integrale_IM.png>] (Relazione
+.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
@@ -669,11 +730,11 @@ LaTeX Warning: There were undefined references.
 
  ) 
 Here is how much of TeX's memory you used:
- 18793 strings out of 467870
- 342915 string characters out of 5435190
- 754971 words of memory out of 5000000
- 47391 multiletter control sequences out of 15000+600000
- 636360 words of font info for 72 fonts, out of 8000000 for 9000
+ 18872 strings out of 467870
+ 345412 string characters out of 5435190
+ 753971 words of memory out of 5000000
+ 47458 multiletter control sequences out of 15000+600000
+ 636660 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  89i,20n,93p,802b,1210s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\39327\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm
@@ -681,14 +742,15 @@ Here is how much of TeX's memory you used:
 ype1/public/amsfonts/cm/cmex10.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cm
 mi12.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmmi6.pfb><D:/MikTex/fonts/t
 ype1/public/amsfonts/cm/cmmi8.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmr
-12.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmr17.pfb><D:/MikTex/fonts/typ
-e1/public/amsfonts/cm/cmr6.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmr8.p
-fb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmsy10.pfb><D:/MikTex/fonts/type1/
-public/amsfonts/cm/cmsy6.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmsy8.pf
-b><D:/MikTex/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Relazione.pdf (16 pages, 1550409 bytes).
+10.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmr12.pfb><D:/MikTex/fonts/typ
+e1/public/amsfonts/cm/cmr17.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmr6.
+pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmr8.pfb><D:/MikTex/fonts/type1/p
+ublic/amsfonts/cm/cmsy10.pfb><D:/MikTex/fonts/type1/public/amsfonts/cm/cmsy6.pf
+b><D:/MikTex/fonts/type1/public/amsfonts/cm/cmsy8.pfb><D:/MikTex/fonts/type1/pu
+blic/amsfonts/cm/cmti12.pfb>
+Output written on Relazione.pdf (22 pages, 2157322 bytes).
 PDF statistics:
- 386 PDF objects out of 1000 (max. 8388607)
- 78 named destinations out of 1000 (max. 500000)
- 331 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 442 PDF objects out of 1000 (max. 8388607)
+ 90 named destinations out of 1000 (max. 500000)
+ 376 words of extra memory for PDF output out of 10000 (max. 10000000)
 
