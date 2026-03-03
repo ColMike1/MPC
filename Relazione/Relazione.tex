@@ -35,7 +35,7 @@
 		\vspace{16pt}
 		{\normalsize DIPARTIMENTO DI INGEGNERIA INFORMATICA ED ELETTRICA E MATEMATICA APPLICATA}
 		
-		\begin{figure}[H][H]
+		\begin{figure}[H]
 			\centering
 			\includegraphics[width=0.7\linewidth]{immagini/logo_unisa.png} 
 		\end{figure}
@@ -399,8 +399,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     Come specificato nel Capitolo 2, le funzioni di trasferimento dei motori sono le seguenti:
 
     \begin{itemize}
-        \item $G_{mrk}(s) =\frac{6.8}{1 + 0.07s}$
-        
+        \item $G_{mrk}(s) =\frac{6.8}{1 + 0.07s}$        
         \item 
          $G_{mi}(s) =\frac{6,667}{1 + 0,07s}$
     \end{itemize}
@@ -434,9 +433,154 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     \end{itemize}
 
 
-    \subsubsection{ny, nu, Wy, Wu}
-    
 
+
+    \subsubsection{Orizzonte di predizione (ny), Orizzonte di controllo (nu), Peso sulla variazione dell'ingresso di controllo ($\lambda$) }
+
+    Nel seguito verranno mostrati i passi che hanno portato alla scelta definitiva dei parametri necessari al corretto funzionamento del controllo predittivo.
+    
+    Nelle simulazioni verra utilizzato un rumore Gaussiano a media nulla e varianza $\sigma^{2} = 10^{-4}$ e un disturbo pari a $0.2$ sull'ingresso di controllo.
+
+
+    \paragraph{Filtro T}
+    
+    Attraverso il file di simulazione $mpc\_simulate\_tfilt\_noconstraints(...)$ è stato possibile tarare i valori di $nu$, $ny$, $\lambda$, $Tfilter$.
+
+    \subparagraph{Motore Michele}
+    \begin{itemize}
+        \item $ny$: $5$:
+        \item $nu$: $1$
+        \item $\lambda$: $100$
+        \item $Tfilt$ : $1 - 0.2z^{-1}$ ;
+    \end{itemize}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_tfilter_simulation_out.png}
+    \end{figure}
+
+    Dall'immagine si evince che il controllo è aggressivo e influenzato dal rumore (si osservi il $\Delta u$). Si propone di aumentare quindi $ny$ a 20, 
+    $nu$ a 3, $\lambda$ a 1000, aumentando il coefficiente del Filtro T a 0.8.
+    
+    \begin{itemize}
+        \item $ny$: $20$:
+        \item $nu$: $3$
+        \item $\lambda$: $1000$
+        \item $Tfilt$ : $1 - 0.8z^{-1}$ ;
+    \end{itemize}
+
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_tfilter_simulation_in.png}
+    \end{figure}
+
+    L'aumento degli orizzonti di predizione e di controllo e di $\lambda$ sembrano aver migliorato la risposta del sistema al riferimento unitario.
+    Per il motore Michele, si sono scelti quindi tali valori.
+
+
+    \subparagraph{Motore Mirko}
+    \begin{itemize}
+        \item $ny$: $5$:
+        \item $nu$: $1$
+        \item $\lambda$: $100$
+        \item $Tfilt$ : $1 - 0.2z^{-1}$ ;
+    \end{itemize}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mrk_tfilter_simulation_out.png}
+    \end{figure}
+
+    Dall'immagine si evince che il controllo è aggressivo e influenzato dal rumore (si osservi il $\Delta u$). Si propone di aumentare quindi $ny$ a 20, 
+    $nu$ a 3, $\lambda$ a 1000, aumentando il coefficiente del Filtro T a 0.8.
+    
+    \begin{itemize}
+        \item $ny$: $20$:
+        \item $nu$: $3$
+        \item $\lambda$: $1000$
+        \item $Tfilt$ : $1 - 0.8z^{-1}$ ;
+    \end{itemize}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_tfilter_simulation_in.png}
+    \end{figure}
+
+    L'aumento degli orizzonti di predizione e di controllo e di $\lambda$ sembrano aver migliorato la risposta del sistema al riferimento unitario.
+    Per il motore Mirko, si sono scelti quindi tali valori.
+
+
+
+
+
+    \paragraph{Modello Indipendente}
+    Attraverso il file di simulazione $imgpc\_tf\_simulate\_noconstraints(...)$ è stato possibile tarare i valori di $nu$, $ny$, $\lambda$.
+
+
+    \subparagraph{Motore Michele}
+
+    \begin{itemize}
+        \item $ny$: $5$:
+        \item $nu$: $1$
+        \item $\lambda$: $100$
+    \end{itemize}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_indipModel_out.png}
+    \end{figure}
+
+    L'azione di controllo sembra essere ottimale in quanto non influenzata eccessivamente dal disturbo ma si notano eccesivi spike dovuti ad un'azione
+    di controllo troppo aggressiva. Per coerenza con la simulazione del Filtro T, si provano $ny$ a 20, $nu$ a 3, $\lambda$ pari 1000.
+
+    \begin{itemize}
+        \item $ny$: $20$:
+        \item $nu$: $3$
+        \item $\lambda$: $1000$
+    \end{itemize}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_indipModel_in.png}
+    \end{figure}
+
+
+    L'azione di controllo è diventata meno aggrssiva con la conseguenza di avere una risposta meno rapida al riferimento e alla reiezione del disturbo. Si sceglieranno comunque
+    questi valori.
+
+
+
+    \subparagraph{Motore Mirko}
+    \begin{itemize}
+        \item $ny$: $5$:
+        \item $nu$: $1$
+        \item $\lambda$: $100$
+    \end{itemize}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mrk_indipModel_out.png}
+    \end{figure}
+
+    L'azione di controllo sembra essere ottimale in quanto non influenzata eccessivamente dal disturbo ma si notano eccesivi spike dovuti ad un'azione
+    di controllo troppo aggressiva. Per coerenza con la simulazione del Filtro T, si provano $ny$ a 20, $nu$ a 3, $\lambda$ pari 1000.
+
+    \begin{itemize}
+        \item $ny$: $20$:
+        \item $nu$: $3$
+        \item $\lambda$: $1000$
+    \end{itemize}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mrk_indipModel_in.png}
+        \caption{Motore Mirko - Modello Indipendente (parametri sintonizzati)}
+    \end{figure}
+
+
+    L'azione di controllo è diventata meno aggrssiva con la conseguenza di avere una risposta meno rapida al riferimento e alla reiezione del disturbo. Si sceglieranno comunque
+    questi valori.
 
 
 
