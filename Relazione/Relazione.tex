@@ -139,7 +139,7 @@ Nello specifico:
 
 L'obiettivo dell'MPC è calcolare la sequenza $\Delta \underrightarrow{u}_{k}$ che minimizzi la funzione di costo quadratica $J$:
 \begin{equation}
-    J = | \underrightarrow{r}{k+1} - \underrightarrow{y}{k+1} |^2_2 + \lambda | \Delta \underrightarrow{u}k |^2_2
+    J = | \underrightarrow{r}_{k+1} - \underrightarrow{y}_{k+1} |^2_2 + \lambda | \Delta \underrightarrow{u}_k |^2_2
 \end{equation}
 
 dove $\underrightarrow{r}{k+1}$ è il riferimento futuro e $\lambda$ è il parametro di peso che regola lo sforzo di controllo.
@@ -152,8 +152,89 @@ ottimo $\Delta \underrightarrow{u}_{k}$. Seguendo la strategia del \textit{Reced
     u_k = u_{k-1} + \Delta u_k
 \end{equation}.
 
+
+
     \subsection{Filtro T}
-    .....
+    Sebbene la formulazione incrementale garantisca l'assenza di errore a regime, la presenza di rumore ad alta frequenza sui sensori può rendere l'azione di
+    controllo eccessivamente nervosa.
+    Per ovviare a questo problema, si introduce il Filtro T, un polinomio di progetto $T(z)$ utilizzato per filtrare l'uscita del processo, affetta da rumore,
+    in ingresso al controllore. Riorganizzando il modello CARIMA in modo da isolare il termine stocastico $\zeta_k$, si ottiene la seguente forma 
+    alternativa:
+
+    \begin{equation}
+        \frac{A(z)}{T(z)}y_k = \frac{b(z)}{T(z)}\Delta u_k + \zeta_k
+    \end{equation}
+    
+    In questa configurazione, il filtro $T(z)$ filtra i segnali utilizzati per la predizione. Poiché l'ipotesi 
+    ottimale per l'evoluzione futura del rumore bianco è $E[\zeta_k] = 0$, è possibile isolare questo termine permettendo al controllore di ignorare
+    le fluttuazioni casuali.
+
+    Dal punto di vista del tuning, il Filtro T viene tipicamente scelto come un filtro passa-basso ($\frac{1}{T(z)}$) della forma:
+     
+     \begin{equation}
+        T(z) = (1 - \gamma z^{-1})^n
+    \end{equation}
+
+    dove il parametro $\gamma \in [0, 1)$ determina la "larghezza di banda" del controllore:
+    
+    \begin{itemize}
+        \item Un valore di $\gamma$ prossimo allo zero rende il controllo estremamente reattivo ma molto 
+        sensibile al rumore.
+        \item Un valore di $\gamma$ più elevato aumenta la robustezza del sistema, filtrando le componenti di disturbo ad alta frequenza, al costo di una risposta
+         dinamica leggermente più lenta.
+    \end{itemize}
+    
+    L'adozione del Filtro T permette quindi di bilanciare le prestazioni nominali del motore con la necessaria stabilità operativa, evitando che
+    il controllo reagisca a disturbi non legati alla reale dinamica del processo.
+
+    \subsubsection{Struttura algebrica e variabili filtrate}
+    
+    Per comprendere come il Filtro T operi concretamente sulle sequenze temporali, è utile osservare la sua traduzione in forma matriciale lungo 
+    l'orizzonte di predizione. Si consideri, a scopo illustrativo, un filtro del primo ordine $T(z) = 1 + t_1 z^{-1}$ e un orizzonte di soli due passi ($n_y = 2$).
+     La relazione nel dominio del tempo tra l'uscita reale $y$ e quella filtrata $\tilde{y}$ è definita come:
+     \begin{equation}
+        y_k = \tilde{y}k + t_1 \tilde{y}_{k-1}
+    \end{equation}
+    
+    Estendendo tale relazione per i passi futuri $k+1$ e $k+2$, si ottiene il sistema:
+    
+    \begin{itemize}
+        \item $y_{k+1} = \tilde{y}_{k+1} + t_1 \tilde{y}_k$
+        \item $y_{k+2} = \tilde{y}_{k+2} + t_1 \tilde{y}_{k+1}$
+    \end{itemize}
+    In forma matriciale, questa relazione corrisponde a:
+    \begin{equation}
+        \begin{bmatrix}
+             y_{k+1} \\ y_{k+2} 
+        \end{bmatrix} 
+        =\underbrace
+        {
+            \begin{bmatrix}
+            1 & 0 \\ t_1 & 1 
+        \end{bmatrix}
+        }_{C_T}
+        \begin{bmatrix}
+             \tilde{y}_{k+1} \\ \tilde{y}_{k+2}
+        \end{bmatrix} +
+\underbrace{
+    \begin{bmatrix} 
+        t_1 \\ 0 
+    \end{bmatrix}}_{H_T}
+    \tilde{y}_k
+\end{equation}
+
+
+
+$$\underrightarrow{\tilde{y}}_{k+1} = C_T^{-1} (\underrightarrow{y}_{k+1} - H_T \underleftarrow{\tilde{y}}_k)$$
+
+
+
+Dalla (2.60) si evince chiaramente il ruolo dei due operatori matriciali:\begin{itemize}\item \textbf{$C_T$}: è una matrice triangolare inferiore che modella l'interazione tra i valori filtrati futuri e quelli reali; la sua invertibilità è sempre garantita dalla presenza di elementi unitari sulla diagonale principale.\item \textbf{$H_T$}: rappresenta la memoria del filtro, ovvero l'influenza dei campioni filtrati passati ($\tilde{y}_k$) sulle evoluzioni future del sistema.\end{itemize}Questa scomposizione algebrica permette di "estrarre" le componenti pulite dai segnali rumorosi attraverso l'operazione di inversione $\underrightarrow{\tilde{y}}_{k+1} = C_T^{-1} (\underrightarrow{y}_{k+1} - H_T \underleftarrow{\tilde{y}}_k)$. Sostituendo tale relazione nell'equazione di predizione standard, si giunge alla formulazione finale (2.62), che consente di calcolare la traiettoria dell'uscita reale utilizzando esclusivamente dati precedentemente filtrati, garantendo così una elevata robustezza ai disturbi stocastici.
+
+
+
+
+
     \subsection{Modello Indipendente}
     .....
     \subsection{Selezione dei parametri di controllo per il progetto}
