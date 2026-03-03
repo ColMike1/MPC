@@ -528,7 +528,7 @@ Package pdftex.def Info: immagini/Cap3/IndipModel.png  used on input line 266.
 
 [10]
 
-Package caption Warning: \label without proper reference on input line 340.
+Package caption Warning: \label without proper reference on input line 342.
 See the caption package documentation for explanation.
 
 
@@ -555,9 +555,6 @@ L3 programming layer <2025-07-11>
 
 
 LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 
  ) 
 Here is how much of TeX's memory you used:
