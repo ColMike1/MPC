@@ -581,10 +581,18 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
 
 
+
+
+
+
+
+
+
     \newpage
     \section{Hands on: Modellazione gerarchia di controllo}
     \subsection{Impostazione della gerarchia}
-    In figura \ref{fig:controlloGenerale} è mostrato lo schema di controllo necessario a garantire la sincronizzazione dei motori dato un certo riferimento.
+    In figura \ref{fig:controlloGenerale} è mostrato lo schema di controllo generale utilizzato per l'implementazione delle due modalità di controllo,
+    necessario a garantire la sincronizzazione dei motori dato un certo riferimento.
     
     \begin{figure}[H]
         \centering
@@ -603,7 +611,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
         \label{fig:crossCoupling}
     \end{figure}
 
-    I controllori MPC (\textbf{5}) riceveranno in ingrsso i riferimenti e daranno in uscita l'ingresso di controllo ai motori.
+    I controllori MPC (\textbf{5}) riceveranno in ingresso i riferimenti e daranno in uscita l'ingresso di controllo ai motori.
 
     In seguito si descriverà la modellazione dei controllori MPC basati su Filtro T e su Modello Indipendente. Per ognuna delle due implementazioni verrà esguita 
     la validazione \textbf{PIL} ($Processor In The Loop$) per verificare la correttezza dell'esecuzione delle istruzioni sulla board $STM32F401RE$.  
@@ -652,11 +660,6 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
             u_k = u{_k-1} + \Delta u_k
         \end{equation}
     \end{enumerate}
-
-
-
-
-
 
 
 
@@ -745,8 +748,18 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     \end{figure}
 
 
+
+
+
     \subsection{Modello Indipendente - Controllo motore Mirko}
-    .....
+    In figura \ref{fig:TfilterStep_mrk} è rappresentata la funzione che genera l'ingresso di controllo per il motore Mirko.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.7\linewidth]{immagini/Cap4/Tfilter_step_mrk.png}
+        \caption{Cross Coupling}
+        \label{fig:TfilterStep_mrk}
+    \end{figure}
     \subsubsection{Validazione con Processor In The Loop}
     .....
     \subsection{Modello Indipendente - Controllo motore Michele con Filtro T}
