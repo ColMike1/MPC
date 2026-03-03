@@ -184,8 +184,21 @@ ottimo $\Delta \underrightarrow{u}_{k}$. Seguendo la strategia del \textit{Reced
          dinamica leggermente più lenta.
     \end{itemize}
     
-    L'adozione del Filtro T permette quindi di bilanciare le prestazioni nominali del motore con la necessaria stabilità operativa, evitando che
-    il controllo reagisca a disturbi non legati alla reale dinamica del processo.
+
+    Essendo che il modello CARIMA è un modello lineare, le predizioni future con i valori filtrati saranno:
+
+    \begin{equation}
+    \underrightarrow{\tilde{y}}_{k+1} = H \Delta \underrightarrow{\tilde{u}}_{k} + P \Delta \underleftarrow{\tilde{u}}_{k-1} + Q \underleftarrow{\tilde{y}}_{k}
+    \end{equation}
+
+    con 
+    \begin{itemize}
+        
+        \item $\underrightarrow{\tilde{y}}_{k} = \frac{\underrightarrow{y}_{k}}{T(z)}$ 
+        \item $\Delta \underrightarrow{\tilde{u}}_{k} = \frac{\Delta \underrightarrow{u}_{k}}{T(z)}$ 
+    \end{itemize}
+    Dovendo esprimere le uscite future $\underrightarrow{y}_{k+1}$ in funzione delle variazioni degli ingressi futuri $\underrightarrow{\Delta u}_{k}$, c'è bisogno di 
+    manipolare algebricamente la precedente equazione.
 
     \subsubsection{Struttura algebrica e variabili filtrate}
     

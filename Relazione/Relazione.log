@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.7.22)  3 MAR 2026 11:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.7.22)  3 MAR 2026 11:39
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -517,7 +517,7 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 [7]
 
 [8]
-Overfull \hbox (2.83963pt too wide) in paragraph at lines 232--233
+Overfull \hbox (2.83963pt too wide) in paragraph at lines 245--246
 \OT1/cmr/m/n/12 dai se-gna-li ru-mo-ro-si at-tra-ver-so l'o-pe-ra-zio-ne di in-ver-sio-ne $[][] = \OML/cmm/m/it/12 C[]\OT1/cmr/m/n/12 ([][] \OMS/cmsy/m/n/12 ^^@
  []
 
@@ -529,24 +529,26 @@ Overfull \hbox (2.83963pt too wide) in paragraph at lines 232--233
 
 [11]
 
-[12] (Relazione.aux)
+[12]
+
+[13] (Relazione.aux)
  ***********
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-07-11>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 18696 strings out of 468149
- 347291 string characters out of 5431082
+ 18698 strings out of 468149
+ 347309 string characters out of 5431082
  747623 words of memory out of 5000000
  47036 multiletter control sequences out of 15000+600000
  634843 words of font info for 70 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 89i,14n,93p,1130b,1052s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 89i,15n,93p,1130b,1052s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\miche\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Relazione.pdf (12 pages, 334257 bytes).
+Output written on Relazione.pdf (13 pages, 336396 bytes).
 PDF statistics:
- 315 PDF objects out of 1000 (max. 8388607)
- 58 named destinations out of 1000 (max. 500000)
+ 321 PDF objects out of 1000 (max. 8388607)
+ 60 named destinations out of 1000 (max. 500000)
  278 words of extra memory for PDF output out of 10000 (max. 10000000)
 
