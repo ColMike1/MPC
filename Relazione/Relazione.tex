@@ -1,0 +1,205 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{float}
+\usepackage{siunitx}
+\usepackage{textcomp}
+\usepackage{caption}
+\captionsetup{justification=centering}
+\captionsetup{font=small}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{50pt}{10pt}
+\titlespacing*{\subsection}{0pt}{35pt}{8pt}
+\titlespacing*{\subsubsection}{0pt}{30pt}{5pt}
+\usepackage{listings} 
+\usepackage{xcolor} 
+\usepackage{bookmark}
+\usepackage{gensymb}
+\usepackage{commath}
+\usepackage{booktabs}
+\usepackage{verbatim}
+\let\oldbackslash\\
+\renewcommand{\\}{\oldbackslash[12pt]}
+
+\setlength{\parindent}{0pt}
+
+\begin{document}
+	\begin{center}
+		{\Large UNIVERSITÀ DEGLI STUDI DI SALERNO\par}
+		\vspace{16pt}
+		{\normalsize DIPARTIMENTO DI INGEGNERIA INFORMATICA ED ELETTRICA E MATEMATICA APPLICATA}
+		
+		\begin{figure}[H]
+			\centering
+			\includegraphics[width=0.7\linewidth]{immagini/logo_unisa.png} 
+		\end{figure}
+		
+		{\large Laurea Magistrale in Ingegneria Informatica\par}
+		\vspace{12pt}
+		Relazione Control System Engineering
+		\vspace{30pt}
+		
+		\begin{table}[h]
+			\centering
+			\begin{tabular}{|l|l|c|l|}
+				\hline
+				\textbf{Nome} & \textbf{Cognome} & \textbf{Matricola} & \multicolumn{1}{c|}{\textbf{Email}} \\ \hline
+				Michele & Colombo & 0622702472 & m.colombo1@studenti.unisa.it
+				\\ \hline
+				Mirko & Campanella & 0622702588 & m.campanella1@studenti.unisa.it \\ \hline
+				 
+			\end{tabular}
+		\end{table}
+	\end{center}
+	
+	\clearpage
+	\tableofcontents
+	\clearpage
+
+
+
+
+
+
+    \section{Specifiche di progetto}
+    .....
+    \subsection{Hardware utilizzato}
+    .....
+    \subsection{Software utilizzato}
+    .....
+    \subsection{Requisiti funzionali}
+    .....
+
+    \newpage
+    \section{Hands on: Calcolo funzioni di trasferimento dei motori}
+    .....
+    \subsection{Motore Mirko}
+    .....
+    \subsection{Motore Michele}
+    .....
+
+    \newpage
+    \section{Modalità di controllo}
+    Per garantire la corretta funzionalità del sistema, ogni motore è gestito da un controllore predittivo (MPC). 
+    Al fine di mitigare i disturbi sull'ingresso di controllo e il rumore di misura, si adotteranno due specifiche implementazioni:
+    \begin{itemize}
+        \item \textbf{Controllo predittivo con Filtro T}: per migliorare la robustezza rispetto ai disturbi di bassa frequenza.
+        \item \textbf{Controllo predittivo con Modello Indipendente}: per una stima più precisa dello stato in presenza di bias.
+    \end{itemize}
+
+    Nel seguito verranno descritti il controllo predittivo basato sull'approccio CARIMA e le due specifiche implementazioni sopra citate.
+
+
+    \subsection{Model Predictive Control - approccio CARIMA}
+    Il controllo predittivo si basa sulla conoscenza di un modello matematico del processo per prevederne l'evoluzione futura.
+    In questa trattazione si adotta la rappresentazione matematica del processo con una funzione di trasferimento ingresso-uscita,utilizzata nel framework CARIMA,
+    in quanto è quella utilizzata nella realizzazione del progetto.
+
+    Il modello CARIMA descrive l'uscita del processo combinando la dinamica deterministica con un modello stocastico del disturbo:
+    
+     \begin{center}
+        $a(z)y_k = b(z)u_k + \frac{T(z)}{\Delta(z)}\zeta(z) $ 
+     \end{center} 
+    
+    dove $T(z)$ è il filtro T da tarare, $\Delta(z) = 1 - z^{-1}$ è l'operatore differenza. La formulazione fa uso di parametri assoluti,
+    tuttavia, il loro utilizzo potrebbe portare a previsioni errate a causa dell'incertezza dei parametri.
+    Per ovviare a questo problema, si moltiplica l'intera equazione per l'operatore $\Delta(z)$, ottenendo un modello basato sulle variazioni:
+    
+    \begin{center}
+        $\Delta(z) a(z)y_k = b(z)\Delta(z) u_k + T(z)\zeta(z)  $ 
+    \end{center}
+    
+    $\Delta y_k$ e $\Delta u_k$ rappresentano le variazioni rispettivamente dell'uscita e dell'ingresso rispetto al passo precedente.
+
+
+    \subsubsection{Legge di controllo e strategia Receding Horizon}
+    Per ricavare l'azione di controllo, il modello CARIMA viene utilizzato per proiettare l'uscita del sistema su un orizzonte di predizione $N_y$.
+    L'uscita predetta viene espressa come somma della risposta libera del sistema (funzione dei dati passati) e della risposta forzata dalle variazioni future 
+    del controllo $\Delta u$.
+
+    \begin{equation}
+        \underrightarrow{y}_{k+1} = H \Delta \underrightarrow{u}_{k} + P \Delta \underleftarrow{u}_{k-1} + Q \underleftarrow{y}_{k}
+    \end{equation}
+    
+    $H \Delta \underrightarrow{u}_{k}$: Rappresenta la risposta forzata, ovvero l'effetto delle variazioni di controllo future che il risolutore deve determinare.
+    $P \Delta \underleftarrow{u}_{k-1}$: Rappresenta l'effetto delle variazioni di controllo già applicate in passato.
+    $Q \underleftarrow{y}_{k}$: Rappresenta il contributo delle uscite passate e correnti.
+
+
+    L'obiettivo dell'MPC è trovare la sequenza di variazioni future $\Delta \underrightarrow{u}_{k}$ che minimizzi la seguente funzione di costo quadratica
+    $J$:
+    \begin{equation}
+        J = | \underrightarrow{r}_{k+1} - \underrightarrow{y}_{k+1} |^2_2 + \lambda | \Delta \underrightarrow{u}_k |^2_2
+    \end{equation}
+    dove $\underrightarrow{r}_{k+1}$ rappresenta il riferimento (setpoint) futuro e $\lambda$ è un parametro di peso che penalizza l'eccessivo sforzo di controllo.
+
+
+    
+    Risolvendo il problema di ottimizzazione quadratica associato alla funzione di costo $J$, si ottiene il vettore delle variazioni ottime
+    $\Delta \mathbf{u}$. Seguendo la strategia del \textit{Receding Horizon}, solo la prima componente $\Delta u_k$ viene effettivamente utilizzata.
+    L'azione di controllo finale inviata agli attuatori è quindi aggiornata in modo ricorsivo:\begin{equation}u_k = u_{k-1} + \Delta u_k\end{equation}.
+    Questo meccanismo garantisce l'integrazione nativa del controllore, permettendo di compensare i disturbi stazionari modellati nel framework CARIMA.
+
+    .....
+    \subsection{Filtro T}
+    .....
+    \subsection{Modello Indipendente}
+    .....
+    \subsection{Selezione dei parametri di controllo per il progetto}
+    .....
+
+    \newpage
+    \section{Hands on: Modellazione gerarchia di controllo}
+    \subsection{Impostazione della gerarchia}
+    .....
+    \subsection{Filtro T - Controllo motore Mirko}
+    .....
+    \subsubsection{Validazione con Processor In The Loop}
+    .....
+    \subsection{Filtro T - Controllo motore Michele con Filtro T}
+    .....
+    \subsubsection{Validazione con Processor In The Loop}
+    .....
+    \subsection{Filtro T - Sincronizzazione con Regolatore PI}
+    .....
+    \subsubsection{Validazione della gerarchia di controllo completa}
+    .....
+    \subsection{Modello Indipendente - Controllo motore Mirko}
+    .....
+    \subsubsection{Validazione con Processor In The Loop}
+    .....
+    \subsection{Modello Indipendente - Controllo motore Michele con Filtro T}
+    .....
+    \subsubsection{Validazione con Processor In The Loop}
+    .....
+    \subsection{Modello Indipendente - Sincronizzazione con Regolatore PI}
+    .....
+    \subsubsection{Validazione della gerarchia di controllo completa}
+    .....
+
+    \newpage
+    \section{Hands on: Costruzione gerarchia di controllo}
+    .....
+    \subsection{Impostazione file ioc da CubeMX}
+    .....
+    \subsection{Implementazione gerarchia di controllo con Filtro T}
+    .....
+    \subsubsection{Risultati}
+    .....
+    \subsection{Implementazione gerarchia di controllo con Modello Indipendente}
+    .....
+    \subsection{Risultati}
+    .....
+
+
+
+
+
+
+
+\end{document}
