@@ -68,21 +68,94 @@
 
 
     \section{Specifiche di progetto}
-    .....
+    L'obiettivo principale del progetto è lo sviluppo e l'implementazione di un sistema di controllo per la sincronizzazione di due attuatori rotativi destinati alla movimentazione di carichi sospesi.
+    
+    
+    \begin{figure}[H]
+    	\centering
+    	\includegraphics[width=0.3\linewidth]{immagini/Cap1/traccia.png}
+    \end{figure}    	
     \subsection{Hardware utilizzato}
-    .....
+    Il sistema è composto dai seguenti elementi hardware:
+    \begin{itemize}
+    	\item \textbf {Attuatori:} due motori DC a spazzole alimentati a 12V dotati di encoder per la misurazione di velocità e posizione (Pololu 37D Gearmotor).
+    	\begin{figure}[H]
+    		\centering
+    		\includegraphics[width=0.3\linewidth]{immagini/Cap1/Motore.png}
+    	\end{figure}
+    	\item \textbf {Trasmissione:} due ruote collegate agli alberi motore.
+    	\begin{figure}[H]
+    		\centering
+    		\includegraphics[width=0.3\linewidth]{immagini/Cap1/Ruota.jpg}
+    	\end{figure}
+    	\item \textbf {Carico:} due elementi di pari peso che devono essere spostati.
+%    	\begin{figure}[H]
+%   		\centering
+%    		\includegraphics[width=0.3]{immagini/Cap1/pesi.jpg}
+%    	\end{figure}
+		\item \textbf {Motor Driver:} per comandare gli attuatori in velocità e in posizione viene utilizzato il modello STM X-Nucleo-IHM04A1.
+		\begin{figure}[H]
+			\centering
+			\includegraphics[width=0.3\linewidth]{immagini/Cap1/Driver.png}
+		\end{figure}
+		\item \textbf {Scheda di sviluppo:} è stata utilizzata una scheda NUCLEO STM32F401RE equipaggiata con il motor driver.
+		\begin{figure}[H]
+			\centering
+			\includegraphics[width=0.3\linewidth]{immagini/Cap1/STM32.png}
+			\includegraphics[width=0.3\linewidth]{immagini/Cap1/STM+Driver.png}
+		\end{figure}
+	\end{itemize}
+		
     \subsection{Software utilizzato}
-    .....
-    \subsection{Requisiti funzionali}
-    .....
+    Gli applicativi software utilizzati per la realizzazione del progetto sono:
+    \begin{itemize}
+    	\item \textbf {MATLAB:} linguaggio di programmazione e ambiente di calcolo basato su testo (scripting). Viene utilizzato per eseguire i test di simulazione per la scelta dei valori del modello MPC e per la possibilità di utilizzare Simulink.
+    	\item \textbf {Simulink:} un ambiente di programmazione grafico (basato su blocchi) che gira sopra MATLAB. Viene utilizzato per la rappresentazione a blocchi del sistema e per eseguirne la validazione PIL.
+    	\item \textbf {CubeMX:} È uno strumento software grafico gratuito fornito da STMicroelectronics. È stato utilizzato per configurare
+    	i pin di controllo del microprocessore e del motor driver.
+    	\begin{figure}[H]
+    		\centering
+    		\includegraphics[width=0.5\linewidth]{immagini/Cap1/CubeMX.jpeg}
+    	\end{figure}
+    \end{itemize}
+    \subsection{Requisiti funzionali}    
+    Il sistema deve soddisfare le seguenti specifiche operative per garantire il controllo del movimento e l'integrazione dei componenti hardware:    
+    \begin{itemize}
+    	\item \textbf{Controllo tramite Joystick:} Il sistema deve acquisire gli input analogici provenienti dal joystick per modulare in tempo reale la velocità e la direzione dei motori. La mappatura degli assi deve garantire una risposta lineare, con una zona morta (\textit{deadzone}) configurabile per prevenire comandi involontari.
+    	
+    	\item \textbf{Sincronizzazione con Motore non Alimentato:} Per quanto concerne il motore privo di alimentazione diretta, il sistema deve implementare una funzione di sincronizzazione in grado di fermare il motore funzionante.
+    \end{itemize}
 
     \newpage
     \section{Hands on: Calcolo funzioni di trasferimento dei motori}
-    .....
+    Il sistema si basa su due motori DC a spazzole alimentati a 12V dotati di encoder per la misurazione di velocità e posizione (Pololu 37D Gearmotor). Per ciascun motore è stata identificata una funzione di trasferimento (fdt) nominale del primo ordine $G(s) =  \mu/(1 + \tau s)$, che mette in relazione la tensione di armatura in ingresso con la velocità angolare della ruota in uscita.
+%    Per l'identificazione dei motori abbiamo ottenuto il modello dalla risposta a gradino utilizzando l'approccio delle aree.
     \subsection{Motore Mirko}
-    .....
+    Per prima cosa è stato individuato il guadagno $\mu$ del motore utilizzando uno schema simulink di base in grado di mostrare in un grafico la velocità del motore in base all'alimentazione fornita ingresso.
+    %\begin{figure}[H][H]
+    %	\centering
+    %	\includegraphics[width=0.7\linewidth]{immagini/Cap2/logo_unisa.png} 
+    %\end{figure}
+    Dall'immagine si evince che con un'alimentazione di 12V la velocità massima del motore è di 84 RPM. Quindi per ottenere $\mu$ dividiamo la velocità per 12V, ovvero la tensione in ingresso ottenendo $\mu = 6,8$.
+    %\begin{figure}[H][H]
+    %	\centering
+    %	\includegraphics[width=0.7\linewidth]{immagini/Cap2/logo_unisa.png} 
+    %\end{figure}
+    Dalla stessa immagine è stato possibile ricavare anche la costante di tempo $\tau$ utilizzando il metodo del 63\%, ovvero è stato individuato il valore pari al 63\% della velocità a 12V e il tempo in cui è stato raggiunto. Ottenendo così $\tau = 0,07$.
+    Per il motore Mrk quindi è stata individuata la fdt: $G(s) = 6,8/(1 + 0,07s)$.
     \subsection{Motore Michele}
-    .....
+    Per l'identificazione del guadagno $\mu$ del motore Mi è stato utilizzato lo stesso metodo applicato al motore Mrk.
+    %\begin{figure}[H][H]
+    %	\centering
+    %	\includegraphics[width=0.7\linewidth]{immagini/Cap2/logo_unisa.png} 
+    %\end{figure}
+    Dall'immagine si evince che la velocità massima del motore con 12V di alimentazione è pari a 80 RPM. Quindi il guadagno sarà $\mu = 6,667$.
+    %\begin{figure}[H][H]
+    %	\centering
+    %	\includegraphics[width=0.7\linewidth]{immagini/Cap2/logo_unisa.png} 
+    %\end{figure}
+    Per la costante di tempo $\tau$ è stato invece utilizzato il metodo grafico delle aree. ... . Ottenendo il valore $\tau = 0,07$.
+    Per il motore Mi è stata quindi individuata la fdt: $G(s) = 6,667/(1 + 0,07s)$.
 
     \newpage
     \section{Modalità di controllo}
@@ -375,7 +448,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{Immagini/Cap3/mi_tfilter_simulation_out.png}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_tfilter_simulation_out.png}
     \end{figure}
 
     Dall'immagine si evince che il controllo è aggressivo e influenzato dal rumore (si osservi il $\Delta u$). Si propone di aumentare quindi $ny$ a 20, 
@@ -391,7 +464,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{Immagini/Cap3/mi_tfilter_simulation_in.png}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_tfilter_simulation_in.png}
     \end{figure}
 
     L'aumento degli orizzonti di predizione e di controllo e di $\lambda$ sembrano aver migliorato la risposta del sistema al riferimento unitario.
@@ -408,7 +481,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{Immagini/Cap3/mrk_tfilter_simulation_out.png}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mrk_tfilter_simulation_out.png}
     \end{figure}
 
     Dall'immagine si evince che il controllo è aggressivo e influenzato dal rumore (si osservi il $\Delta u$). Si propone di aumentare quindi $ny$ a 20, 
@@ -423,7 +496,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{Immagini/Cap3/mi_tfilter_simulation_in.png}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_tfilter_simulation_in.png}
     \end{figure}
 
     L'aumento degli orizzonti di predizione e di controllo e di $\lambda$ sembrano aver migliorato la risposta del sistema al riferimento unitario.
@@ -447,7 +520,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{Immagini/Cap3/mi_indipModel_out.png}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_indipModel_out.png}
     \end{figure}
 
     L'azione di controllo sembra essere ottimale in quanto non influenzata eccessivamente dal disturbo ma si notano eccesivi spike dovuti ad un'azione
@@ -461,7 +534,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{Immagini/Cap3/mi_indipModel_in.png}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mi_indipModel_in.png}
     \end{figure}
 
 
@@ -479,7 +552,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{Immagini/Cap3/mrk_indipModel_out.png}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mrk_indipModel_out.png}
     \end{figure}
 
     L'azione di controllo sembra essere ottimale in quanto non influenzata eccessivamente dal disturbo ma si notano eccesivi spike dovuti ad un'azione
@@ -493,7 +566,8 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{Immagini/Cap3/mrk_inipModel_in.png}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap3/mrk_indipModel_in.png}
+        \caption{Motore Mirko - Modello Indipendente (parametri sintonizzati)}
     \end{figure}
 
 
