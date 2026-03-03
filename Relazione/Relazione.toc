@@ -11,7 +11,7 @@
 \contentsline {subsection}{\numberline {3.1}Model Predictive Control - approccio CARIMA}{5}{subsection.3.1}%
 \contentsline {subsubsection}{\numberline {3.1.1}Legge di controllo e strategia Receding Horizon}{6}{subsubsection.3.1.1}%
 \contentsline {subsection}{\numberline {3.2}Filtro T}{6}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Modello Indipendente}{6}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.3}Modello Indipendente}{7}{subsection.3.3}%
 \contentsline {subsection}{\numberline {3.4}Selezione dei parametri di controllo per il progetto}{7}{subsection.3.4}%
 \contentsline {section}{\numberline {4}Hands on: Modellazione gerarchia di controllo}{8}{section.4}%
 \contentsline {subsection}{\numberline {4.1}Impostazione della gerarchia}{8}{subsection.4.1}%

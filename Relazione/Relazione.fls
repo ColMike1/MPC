@@ -1,6 +1,6 @@
-PWD c:\Users\miche\OneDrive\Desktop\UNIVERSITA\MAGISTRALE\ANNO 2\IoT and Embedded System\Control System Engineering\esame\Relazione
+PWD c:\Users\miche\Desktop\GitRepositories\MPC\Relazione
 INPUT C:\Users\miche\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\miche\OneDrive\Desktop\UNIVERSITA\MAGISTRALE\ANNO 2\IoT and Embedded System\Control System Engineering\esame\Relazione\Relazione.tex
+INPUT c:\Users\miche\Desktop\GitRepositories\MPC\Relazione\Relazione.tex
 OUTPUT Relazione.log
 INPUT C:\Users\miche\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\miche\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
@@ -219,8 +219,6 @@ INPUT .\Relazione.toc
 INPUT Relazione.toc
 OUTPUT Relazione.toc
 INPUT C:\Users\miche\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx12.tfm
-INPUT C:\Users\miche\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx8.tfm
-INPUT C:\Users\miche\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx6.tfm
 INPUT C:\Users\miche\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmti12.tfm
 INPUT Relazione.aux
 INPUT C:\Users\miche\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tcrm1200.pk
