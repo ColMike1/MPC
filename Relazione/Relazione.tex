@@ -74,6 +74,7 @@
     \begin{figure}[H]
     	\centering
     	\includegraphics[width=0.3\linewidth]{immagini/Cap1/traccia.png}
+    	\caption{sistema}
     \end{figure}    	
     \subsection{Hardware utilizzato}
     Il sistema è composto dai seguenti elementi hardware:
@@ -82,27 +83,28 @@
     	\begin{figure}[H]
     		\centering
     		\includegraphics[width=0.3\linewidth]{immagini/Cap1/Motore.png}
+    		\caption{motore}
     	\end{figure}
     	\item \textbf {Trasmissione:} due ruote collegate agli alberi motore.
     	\begin{figure}[H]
     		\centering
     		\includegraphics[width=0.3\linewidth]{immagini/Cap1/Ruota.jpg}
+    		\caption{ruota}
     	\end{figure}
     	\item \textbf {Carico:} due elementi di pari peso che devono essere spostati.
-%    	\begin{figure}[H]
-%   		\centering
-%    		\includegraphics[width=0.3]{immagini/Cap1/pesi.jpg}
-%    	\end{figure}
 		\item \textbf {Motor Driver:} per comandare gli attuatori in velocità e in posizione viene utilizzato il modello STM X-Nucleo-IHM04A1.
 		\begin{figure}[H]
 			\centering
 			\includegraphics[width=0.3\linewidth]{immagini/Cap1/Driver.png}
+			\caption{Driver}
 		\end{figure}
 		\item \textbf {Scheda di sviluppo:} è stata utilizzata una scheda NUCLEO STM32F401RE equipaggiata con il motor driver.
 		\begin{figure}[H]
 			\centering
 			\includegraphics[width=0.3\linewidth]{immagini/Cap1/STM32.png}
+			\caption{STM32F401RE}
 			\includegraphics[width=0.3\linewidth]{immagini/Cap1/STM+Driver.png}
+			\caption{STM + Driver}
 		\end{figure}
 	\end{itemize}
 		
@@ -116,6 +118,7 @@
     	\begin{figure}[H]
     		\centering
     		\includegraphics[width=0.5\linewidth]{immagini/Cap1/CubeMX.jpeg}
+    		\caption{CubeMX}
     	\end{figure}
     \end{itemize}
     \subsection{Requisiti funzionali}    
@@ -129,28 +132,30 @@
     \newpage
     \section{Hands on: Calcolo funzioni di trasferimento dei motori}
     Il sistema si basa su due motori DC a spazzole alimentati a 12V dotati di encoder per la misurazione di velocità e posizione (Pololu 37D Gearmotor). Per ciascun motore è stata identificata una funzione di trasferimento (fdt) nominale del primo ordine $G(s) =  \mu/(1 + \tau s)$, che mette in relazione la tensione di armatura in ingresso con la velocità angolare della ruota in uscita.
-%    Per l'identificazione dei motori abbiamo ottenuto il modello dalla risposta a gradino utilizzando l'approccio delle aree.
     \subsection{Motore Mirko}
     Per prima cosa è stato individuato il guadagno $\mu$ del motore utilizzando uno schema simulink di base in grado di mostrare in un grafico la velocità del motore in base all'alimentazione fornita ingresso.
-    %\begin{figure}[H][H]
-    %	\centering
-    %	\includegraphics[width=0.7\linewidth]{immagini/Cap2/logo_unisa.png} 
-    %\end{figure}
-    Dall'immagine si evince che con un'alimentazione di 12V la velocità massima del motore è di 84 RPM. Quindi per ottenere $\mu$ dividiamo la velocità per 12V, ovvero la tensione in ingresso ottenendo $\mu = 6,8$.
-    %\begin{figure}[H][H]
-    %	\centering
-    %	\includegraphics[width=0.7\linewidth]{immagini/Cap2/logo_unisa.png} 
-    %\end{figure}
-    Dalla stessa immagine è stato possibile ricavare anche la costante di tempo $\tau$ utilizzando il metodo del 63\%, ovvero è stato individuato il valore pari al 63\% della velocità a 12V e il tempo in cui è stato raggiunto. Ottenendo così $\tau = 0,07$.
+    \begin{figure}[H]
+    	\centering
+    	\includegraphics[width=0.7\linewidth]{immagini/Cap2/Speed_Mrk.png}
+    	\caption{grafico velocità Mrk} 
+    \end{figure}
+    Dall'immagine si evince che con un'alimentazione di 12V la velocità massima del motore è di 82 RPM. Quindi per ottenere $\mu$ dividiamo la velocità per 12V, ovvero la tensione in ingresso ottenendo $\mu = 6,8$.
+    \begin{figure}[H]
+    	\centering
+    	\includegraphics[width=0.7\linewidth]{immagini/Cap2/Tau_Mrk.png}
+    	\caption{grafico valore 63\% velocità} 
+    \end{figure}
+    Dalla stessa immagine è stato possibile ricavare anche la costante di tempo $\tau$ utilizzando il metodo del 63\%, ovvero è stato individuato il valore pari al 63\% della velocità a 12V cioè 51,66 e il tempo in cui è stato raggiunto. Ottenendo così $\tau = 0,07$.
     Per il motore Mrk quindi è stata individuata la fdt: $G(s) = 6,8/(1 + 0,07s)$.
     \subsection{Motore Michele}
     Per l'identificazione del guadagno $\mu$ del motore Mi è stato utilizzato lo stesso metodo applicato al motore Mrk.
-    %\begin{figure}[H][H]
-    %	\centering
-    %	\includegraphics[width=0.7\linewidth]{immagini/Cap2/logo_unisa.png} 
-    %\end{figure}
+    \begin{figure}[H]
+    	\centering
+    	\includegraphics[width=0.7\linewidth]{immagini/Cap2/Speed_Mi.png}
+    	\caption{grafico velocità Mi} 
+    \end{figure}
     Dall'immagine si evince che la velocità massima del motore con 12V di alimentazione è pari a 80 RPM. Quindi il guadagno sarà $\mu = 6,667$.
-    %\begin{figure}[H][H]
+    %\begin{figure}[H]
     %	\centering
     %	\includegraphics[width=0.7\linewidth]{immagini/Cap2/logo_unisa.png} 
     %\end{figure}
@@ -336,11 +341,12 @@ Questa sarà l'equazione usata per minimizzare la funzione di costo $J$.
     
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.7\linewidth]{immagini/Cap3/IndipModel.png} 
+    \includegraphics[width=0.7\linewidth]{immagini/Cap3/IndipModel.png}
+    \caption{schema modello indipendente} 
 \end{figure}
 
 
-La predizione futura con modello indipendente fa uso della simulazione del modello del processo in parallelo con il processo stesso
+La predizione futura con modello indipendente fa uso della simulazione del modello del processo in parallelo con il processo stesso.
 L'idea sta nel catturare la differenza tra l'uscita del processo, che può essere affetto da rumore, e l'uscita del modello che non lo è.
 
 
@@ -393,8 +399,9 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     Come specificato nel Capitolo 2, le funzioni di trasferimento dei motori sono le seguenti:
 
     \begin{itemize}
-        \item $G_{mrk}(s) =\frac{6.8}{1 + 0.07s}$
-        \item $G_{mi}(s) = \frac{6.667}{1 + 0.07s}$
+        \item $G_{mrk}(s) =\frac{6.8}{1 + 0.07s}$        
+        \item 
+         $G_{mi}(s) =\frac{6,667}{1 + 0,07s}$
     \end{itemize}
 
     \subsubsection{Scelta Periodo di campionamento Td}
@@ -403,7 +410,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     compromesso tra affidabilità e carico computazionale. Considerando il tempo di salita $t_r$, il periodo di campionamento è stato scelto in modo 
     da essere compreso nel seguente range:
 
-    $$\frac{t_r}{10} \leq T_d \leq \frac{t_r}{4}$$
+    $$\frac{t_r}{20} \leq T_d \leq \frac{t_r}{4}$$
 
     In figura \ref{fig:riseTimeMotors} sono visualizzati i tempi di salita di entrambi i motori, da cui si nota essere identici e pari $0.154$, quindi si ha che
     
@@ -412,9 +419,10 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
         \includegraphics[width=0.7\linewidth]{immagini/Cap3/RiseTime_motori.png}
         \caption{Rise Time of Motors}
         \label{fig:riseTimeMotors}
+        \caption{grafico riseTime motori}
     \end{figure}
     
-    il tempo di $T_d$ deve valere tra $$0.0154 \leq T_d \leq 0.0385$$
+    il tempo di $T_d$ deve valere tra $$0.0077 \leq T_d \leq 0.0385$$
 
     A tale scopo si è scelto come periodo di campionamento $T_d$ il valore $0.01$.
 
@@ -796,15 +804,40 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     \section{Hands on: Costruzione gerarchia di controllo}
     .....
     \subsection{Impostazione file ioc da CubeMX}
-    .....
+    \begin{figure}[H]
+    	\centering
+    	\includegraphics[width=0.5\linewidth]{immagini/Cap1/CubeMX.jpeg}
+    	\caption{CubeMX}
+    \end{figure}
+    Questa è la configurazione dei Pin della scheda per poter utilizzare su Simulink:
+    \begin{itemize}
+    	\item \textbf{i blocchi Encoder.}
+    	\item \textbf{i blocchi Digital Port Write per abilitare il Motor Driver.}
+    	\item \textbf{i blocchi PWM Output per chiudere gli switch del ponte H che abilita i motori.}
+    \end{itemize}
     \subsection{Implementazione gerarchia di controllo con Filtro T}
     .....
     \subsubsection{Risultati}
-    .....
+    \begin{figure}[H]
+    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/Speed_T-filtro.png}
+    	\caption{grafico confronto Speed motori T-filtro}
+    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/u_MPC_T-filtro.png}
+    	\caption{grafico confronto uscite di controllo T-filtro}
+    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/U_Integrale_T-filtro.png}
+    	\caption{grafico uscita di controllo del PI T-filtro}
+	\end{figure}
     \subsection{Implementazione gerarchia di controllo con Modello Indipendente}
     .....
     \subsection{Risultati}
-    .....
+    \begin{figure}[H]
+    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/Speed_IM.png}
+    	\caption{grafico confronto Speed motori IM}
+    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/u_MPC_IM.png}
+    	\caption{grafico confronto uscite di controllo IM}
+    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/U_Integrale_IM.png}
+    	\caption{grafico uscita di controllo del PI IM}
+    \end{figure}
+
 
 
 
