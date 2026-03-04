@@ -79,26 +79,26 @@
     \subsection{Hardware utilizzato}
     Il sistema è composto dai seguenti elementi hardware:
     \begin{itemize}
-    	\item \textbf {Attuatori:} due motori DC a spazzole alimentati a 12V dotati di encoder per la misurazione di velocità e posizione (Pololu 37D Gearmotor).
+    	\item \textbf{Attuatori:} due motori DC a spazzole alimentati a 12V dotati di encoder per la misurazione di velocità e posizione (Pololu 37D Gearmotor).
     	\begin{figure}[H]
     		\centering
     		\includegraphics[width=0.3\linewidth]{immagini/Cap1/Motore.png}
     		\caption{motore}
     	\end{figure}
-    	\item \textbf {Trasmissione:} due ruote collegate agli alberi motore.
+    	\item \textbf{Trasmissione:} due ruote collegate agli alberi motore.
     	\begin{figure}[H]
     		\centering
     		\includegraphics[width=0.3\linewidth]{immagini/Cap1/Ruota.jpg}
     		\caption{ruota}
     	\end{figure}
-    	\item \textbf {Carico:} due elementi di pari peso che devono essere spostati.
+    	\item \textbf{Carico:} due elementi di pari peso che devono essere spostati.
 		\item \textbf {Motor Driver:} per comandare gli attuatori in velocità e in posizione viene utilizzato il modello STM X-Nucleo-IHM04A1.
 		\begin{figure}[H]
 			\centering
 			\includegraphics[width=0.3\linewidth]{immagini/Cap1/Driver.png}
 			\caption{Driver}
 		\end{figure}
-		\item \textbf {Scheda di sviluppo:} è stata utilizzata una scheda NUCLEO STM32F401RE equipaggiata con il motor driver.
+		\item \textbf{Scheda di sviluppo:} è stata utilizzata una scheda NUCLEO STM32F401RE equipaggiata con il motor driver.
 		\begin{figure}[H]
 			\centering
 			\includegraphics[width=0.3\linewidth]{immagini/Cap1/STM32.png}
@@ -106,6 +106,13 @@
 			\includegraphics[width=0.3\linewidth]{immagini/Cap1/STM+Driver.png}
 			\caption{STM + Driver}
 		\end{figure}
+        \item \textbf{ESP32}: è stata utilizzata una scheda ESP32 per la ricezione di comandi da un Joystick tramite protocollo bluethooth e 
+                             l'invio di questi alla scheda STM32F4 con protocollo UART. 
+                             \begin{figure}[H]
+                                \centering
+                                \includegraphics[width=0.3\linewidth]{immagini/Cap1/ESP32.png}
+                                \caption{ESP32}
+                             \end{figure}
 	\end{itemize}
 		
     \subsection{Software utilizzato}
@@ -128,6 +135,20 @@
     	
     	\item \textbf{Sincronizzazione con Motore non Alimentato:} Per quanto concerne il motore privo di alimentazione diretta, il sistema deve implementare una funzione di sincronizzazione in grado di fermare il motore funzionante.
     \end{itemize}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     \newpage
     \section{Hands on: Calcolo funzioni di trasferimento dei motori}
@@ -161,6 +182,26 @@
     %\end{figure}
     Per la costante di tempo $\tau$ è stato invece utilizzato il metodo grafico delle aree. ... . Ottenendo il valore $\tau = 0,07$.
     Per il motore Mi è stata quindi individuata la fdt: $G(s) = 6,667/(1 + 0,07s)$.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     \newpage
     \section{Modalità di controllo}
@@ -332,8 +373,6 @@ Sostituendo $\underrightarrow{\tilde{y}}_{k+1}$ e $\Delta\underrightarrow{\tilde
 \end{equation}
 
 Questa sarà l'equazione usata per minimizzare la funzione di costo $J$.
-
-
 
 
 
@@ -596,6 +635,18 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
     \newpage
     \section{Hands on: Modellazione gerarchia di controllo}
     \subsection{Impostazione della gerarchia}
@@ -648,7 +699,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     \begin{figure}[H]
         \centering
         \includegraphics[width=0.7\linewidth]{immagini/Cap4/Tfilter_step_mrk.png}
-        \caption{Cross Coupling}
+        \caption{Matlab Function per lo step di controllo MPC con Filtro T}
         \label{fig:TfilterStep_mrk}
     \end{figure}
 
@@ -715,13 +766,13 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
 
     \subsection{Filtro T - Controllo motore Michele con Filtro T}
-    Il controllo predittivo con filtro T per il motore Michele segue la stessa linea del controllo predittivo per il motore Mirko. In figura \ref{fig:TfilterStepMiPilResult} è 
+    Il controllo predittivo con filtro T per il motore Michele segue la stessa linea del controllo predittivo per il motore Mirko. In figura \ref{fig:codice_mi_tfilter} è 
     mostrato il codice di controllo predittivo con filtro T relativo al motore Michele.
     \begin{figure}[H]
         \centering
         \includegraphics[width=0.9\linewidth]{immagini/Cap4/codiceTfilter_mi.png}
         \caption{Codice controllore Tfilter - motore Michele}
-        \label{fig:TfilterStepMiPilResult}
+        \label{fig:codice_mi_tfilter}
     \end{figure}
 
 
@@ -848,19 +899,50 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     quello relativo al motore Michele.
     
     Anche in questo caso, la differenza tra l'azione di controllo del controllore in esecuzione dulla STM32F401 e l'azione di controllo del controllore
-    in esecuzione sul PC è nulla, come si evince dai risultati mostrati in figura \ref{fig:TfilterStepMiPilResult}
+    in esecuzione sul PC è nulla, come si evince dai risultati mostrati in figura \ref{fig:risultatiPIL_IMMichele}
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.9\linewidth]{immagini/Cap4/Tfilter_step_mi_PIL_result.png}
-        \caption{PIL Tfilter Mi Risultati}
-        \label{fig:TfilterStepMiPilResult}
+        \includegraphics[width=0.9\linewidth]{immagini/Cap4/PIL_imMichele_results.png}
+        \caption{Risultati PIL Modello Indipendente - motore Michele}
+        \label{fig:risultatiPIL_IMMichele}
     \end{figure}
-    \subsection{Modello Indipendente - Sincronizzazione con Regolatore PI}
-    .....
-    \subsubsection{Validazione della gerarchia di controllo completa}
-    .....
 
+
+
+
+
+
+
+
+
+    \subsection{Modello Indipendente - Sincronizzazione con Regolatore PI}
+    Oltre ai singoli controlli MPC con Modello Indipendente, è stata eseguita la validazione PIL del ciclo di controllo completo, includendo il regolatore di sincronizzazione, come mostrato in figura \ref{fullControl_IM}.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap4/fullContro_IMPil.png}
+        \caption{Schema PIL completo con Modello Indipendente}
+        \label{fullControl_IM}
+    \end{figure}
+
+    In figura \ref{fig:zoom_fullControl_IM} è mostrato lo schema di controllo che verrà testato in PIL.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{immagini/Cap4/zoom_fullControlImPIL.png}
+        \caption{Schema di controllo completo con modello indipendente}
+        \label{fig:zoom_fullControl_IM}
+    \end{figure}
+
+
+    \subsubsection{Validazione della gerarchia di controllo completa}
+    I risultati PIL relativi alla validazione della gerarchia di controllo completa sono mostrati in figura \ref{validazioneFullControl_IM}.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{immagini/Cap4/ResultsPIL_IMfULLCONTROL.png}
+        \caption{Risultati PIL controllo completo - Modello Indipendente}
+        \label{validazioneFullControl_IM}
+    \end{figure}
 
 
 
@@ -883,8 +965,54 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
 
     \newpage
-    \section{Hands on: Costruzione gerarchia di controllo}
-    .....
+    \section{Hands on: Costruzione gerarchia di controllo e risultati sul sistema reale}
+    
+    Per ogni modalità di controllo, quindi sia per MPC con filtro T che con modello indipendente, si sono sostituiti i modelli dei processi
+    finora trattati nel dominio $Z$, con i processi reali.
+
+    In figura \ref{fig:procRealeMirkoMichele} sono mostrati i due modelli simulink relativi rispettivamente al motore Mirko e 
+    motore Michele che ricevono in ingresso la u di controllo del controllore MPC, e in output la velocità in $RPM$.  
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.45\linewidth]{immagini/Cap5/procRealemrk.png}
+        \hspace{0.1cm}
+        \includegraphics[width=0.45\linewidth]{immagini/Cap5/procRealemi.png}
+        \caption{Ingressi di controllo, attuazioni e uscite del processo}
+        \label{fig:procRealeMirkoMichele}
+    \end{figure}
+
+    In figura \ref{fig:controlloreale_TF} è mostrato lo schema di completo controllo con Filtro T.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{immagini/Cap5/Controllo_TFILTER_reale.png}
+        \caption{Controllo completo - filtro T}
+        \label{fig:controlloreale_TF}
+    \end{figure}
+
+    In figura \ref{fig:controlloreale_IM} è mostrato lo schema di completo controllo con Filtro T.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\linewidth]{immagini/Cap5/ControlloIM_REALE.png}
+        \caption{Controllo completo - Modello Indipendente}
+        \label{fig:controlloreale_IM}
+    \end{figure}
+
+    Nel codice della STM32 sono state introdotte variabili di disturbo e rumore per ogni processo. Per quest'ultima variabile
+    si è adottata una distribuzione Gaussiana ($\mu=0$, $\sigma^2=0.01$). L'impiego di seed differenti per ciascuna variabile
+    assicura la mutua indipendenza e l'aleatorietà delle variabili.
+
+    \subsection{Assegnazione riferimento}
+
+    Come specificato nei requisiti funzionali, il riferimento è essegnato tramite l'analogico di un Joystick che comunica con protocollo Bluethooth ad un ESP32.
+    L'ESP32 comunica i dati alla STM32F401RE ad intervalli di tempo di $150$ millisecondi con protocollo UART. La STM32 include una ricezione non bloccante, quindi con uso di 
+    interruzione, per la lettura dei dati inviati dall'ESP32.
+
+    
+
+
     \subsection{Impostazione file ioc da CubeMX}
     \begin{figure}[H]
     	\centering
@@ -897,28 +1025,76 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     	\item \textbf{i blocchi Digital Port Write per abilitare il Motor Driver.}
     	\item \textbf{i blocchi PWM Output per chiudere gli switch del ponte H che abilita i motori.}
     \end{itemize}
-    \subsection{Implementazione gerarchia di controllo con Filtro T}
-    .....
-    \subsubsection{Risultati}
-    \begin{figure}[H]
-    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/Speed_T-filtro.png}
-    	\caption{grafico confronto Speed motori T-filtro}
-    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/u_MPC_T-filtro.png}
-    	\caption{grafico confronto uscite di controllo T-filtro}
-    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/U_Integrale_T-filtro.png}
-    	\caption{grafico uscita di controllo del PI T-filtro}
-	\end{figure}
-    \subsection{Implementazione gerarchia di controllo con Modello Indipendente}
-    .....
-    \subsection{Risultati}
-    \begin{figure}[H]
-    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/Speed_IM.png}
-    	\caption{grafico confronto Speed motori IM}
-    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/u_MPC_IM.png}
-    	\caption{grafico confronto uscite di controllo IM}
-    	\includegraphics[width=0.5\linewidth]{immagini/Cap5/U_Integrale_IM.png}
-    	\caption{grafico uscita di controllo del PI IM}
-    \end{figure}
+
+
+
+
+
+
+    \subsection{Risultati controllo MPC con filtro T}
+    Nel seguito verranno mostrati i risultati ottenuti eseguendo i codici sul sistema reale con filtro T.
+    \begin{itemize}
+        \item \textbf{Grafico completo}:
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{immagini/Cap5/GraficoCompleto.png}
+            \caption{Grafico completo con riferimenti, ingressi di controllo e velocità dei motori}
+        \end{figure}
+        \item \textbf{U di controllo MPC}:
+            \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{immagini/Cap5/u_MPC_entrambi.png}
+            \caption{Grafico con ingressi di controllo provenienti dai controllori MPC}
+            \end{figure}
+        \item \textbf{Velocità motori}:
+            \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{immagini/Cap5/RPM_entrmabi.png}
+            \caption{Grafico con velocità in RPM di entrambi i motori}
+            \end{figure}
+        \item \textbf{U di controllo Sincronizzatore}:
+            \begin{figure}[H]
+                \centering
+                \includegraphics[width=0.7\linewidth]{immagini/Cap5/Usincro.png}
+            \caption{Grafico con ingresso di controllo proveniente dal sincronizzatore}
+            
+            \end{figure}
+    \end{itemize}
+
+
+
+    \subsection{Risultati controllo MPC con modello indipendente}
+
+    Nel seguito verranno mostrati i risultati ottenuti eseguendo i codici sul sistema reale con Modello Indipendente.
+    \begin{itemize}
+        \item \textbf{Grafico completo}:
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{immagini/Cap5/graficoCompletoIM.png}
+            \caption{Grafico completo con riferimenti, ingressi di controllo e velocità dei motori}
+        \end{figure}
+        \item \textbf{U di controllo MPC}:
+            \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{immagini/Cap5/UMPC_IM_entrambi.png}
+            \caption{Grafico con ingressi di controllo provenienti dai controllori MPC}
+            \end{figure}
+        \item \textbf{Velocità motori}:
+            \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{immagini/Cap5/RPM_IM_entrambi.png}
+            \caption{Grafico con velocità in RPM di entrambi i motori}
+            \end{figure}
+        \item \textbf{U di controllo Sincronizzatore}:
+            \begin{figure}[H]
+                \centering
+                \includegraphics[width=0.7\linewidth]{immagini/Cap5/usincro_IM.png}
+            \caption{Grafico con ingresso di controllo proveniente dal sincronizzatore}
+            
+            \end{figure}
+    \end{itemize}
+
+
 
 
 

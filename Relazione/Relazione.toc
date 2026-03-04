@@ -4,42 +4,41 @@
 \contentsline {subsection}{\numberline {1.1}Hardware utilizzato}{4}{subsection.1.1}%
 \contentsline {subsection}{\numberline {1.2}Software utilizzato}{6}{subsection.1.2}%
 \contentsline {subsection}{\numberline {1.3}Requisiti funzionali}{7}{subsection.1.3}%
-\contentsline {section}{\numberline {2}Hands on: Calcolo funzioni di trasferimento dei motori}{8}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Motore Mirko}{8}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Motore Michele}{9}{subsection.2.2}%
-\contentsline {section}{\numberline {3}Modalità di controllo}{11}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Model Predictive Control - approccio CARIMA}{11}{subsection.3.1}%
-\contentsline {subsubsection}{\numberline {3.1.1}Legge di controllo e strategia Receding Horizon}{12}{subsubsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.2}Filtro T}{12}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Modello Indipendente}{14}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Selezione dei parametri di controllo per il progetto}{15}{subsection.3.4}%
-\contentsline {subsubsection}{\numberline {3.4.1}Scelta Periodo di campionamento Td}{16}{subsubsection.3.4.1}%
-\contentsline {subsubsection}{\numberline {3.4.2}Orizzonte di predizione (ny), Orizzonte di controllo (nu), Peso sulla variazione dell'ingresso di controllo ($\lambda $)}{17}{subsubsection.3.4.2}%
-\contentsline {paragraph}{Filtro T}{17}{paragraph*.14}%
-\contentsline {subparagraph}{Motore Michele}{17}{subparagraph*.15}%
-\contentsline {subparagraph}{Motore Mirko}{18}{subparagraph*.18}%
-\contentsline {paragraph}{Modello Indipendente}{20}{paragraph*.21}%
-\contentsline {subparagraph}{Motore Michele}{20}{subparagraph*.22}%
-\contentsline {subparagraph}{Motore Mirko}{21}{subparagraph*.25}%
-\contentsline {section}{\numberline {4}Hands on: Modellazione gerarchia di controllo}{23}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Impostazione della gerarchia}{23}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Filtro T - Controllo motore Mirko}{24}{subsection.4.2}%
-\contentsline {subsubsection}{\numberline {4.2.1}Implementazione della legge di controllo}{25}{subsubsection.4.2.1}%
-\contentsline {subsubsection}{\numberline {4.2.2}Validazione con Processor In The Loop}{26}{subsubsection.4.2.2}%
-\contentsline {subsection}{\numberline {4.3}Filtro T - Controllo motore Michele con Filtro T}{27}{subsection.4.3}%
-\contentsline {subsubsection}{\numberline {4.3.1}Validazione con Processor In The Loop}{28}{subsubsection.4.3.1}%
-\contentsline {subsection}{\numberline {4.4}Filtro T - Sincronizzazione con Regolatore PI}{29}{subsection.4.4}%
-\contentsline {subsubsection}{\numberline {4.4.1}Validazione della gerarchia di controllo completa}{30}{subsubsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.5}Modello Indipendente - Controllo motore Mirko}{30}{subsection.4.5}%
-\contentsline {subsubsection}{\numberline {4.5.1}Implementazione della legge di controllo}{31}{subsubsection.4.5.1}%
-\contentsline {subsubsection}{\numberline {4.5.2}Validazione con Processor In The Loop}{32}{subsubsection.4.5.2}%
-\contentsline {subsection}{\numberline {4.6}Modello Indipendente - Controllo motore Michele}{33}{subsection.4.6}%
-\contentsline {subsubsection}{\numberline {4.6.1}Validazione con Processor In The Loop}{33}{subsubsection.4.6.1}%
-\contentsline {subsection}{\numberline {4.7}Modello Indipendente - Sincronizzazione con Regolatore PI}{34}{subsection.4.7}%
-\contentsline {subsubsection}{\numberline {4.7.1}Validazione della gerarchia di controllo completa}{34}{subsubsection.4.7.1}%
-\contentsline {section}{\numberline {5}Hands on: Costruzione gerarchia di controllo}{35}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Impostazione file ioc da CubeMX}{35}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Implementazione gerarchia di controllo con Filtro T}{35}{subsection.5.2}%
-\contentsline {subsubsection}{\numberline {5.2.1}Risultati}{36}{subsubsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.3}Implementazione gerarchia di controllo con Modello Indipendente}{36}{subsection.5.3}%
-\contentsline {subsection}{\numberline {5.4}Risultati}{37}{subsection.5.4}%
+\contentsline {section}{\numberline {2}Hands on: Calcolo funzioni di trasferimento dei motori}{9}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Motore Mirko}{9}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Motore Michele}{10}{subsection.2.2}%
+\contentsline {section}{\numberline {3}Modalità di controllo}{12}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Model Predictive Control - approccio CARIMA}{12}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Legge di controllo e strategia Receding Horizon}{13}{subsubsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.2}Filtro T}{13}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Modello Indipendente}{15}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Selezione dei parametri di controllo per il progetto}{16}{subsection.3.4}%
+\contentsline {subsubsection}{\numberline {3.4.1}Scelta Periodo di campionamento Td}{17}{subsubsection.3.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.2}Orizzonte di predizione (ny), Orizzonte di controllo (nu), Peso sulla variazione dell'ingresso di controllo ($\lambda $)}{18}{subsubsection.3.4.2}%
+\contentsline {paragraph}{Filtro T}{18}{paragraph*.15}%
+\contentsline {subparagraph}{Motore Michele}{18}{subparagraph*.16}%
+\contentsline {subparagraph}{Motore Mirko}{19}{subparagraph*.19}%
+\contentsline {paragraph}{Modello Indipendente}{21}{paragraph*.22}%
+\contentsline {subparagraph}{Motore Michele}{21}{subparagraph*.23}%
+\contentsline {subparagraph}{Motore Mirko}{22}{subparagraph*.26}%
+\contentsline {section}{\numberline {4}Hands on: Modellazione gerarchia di controllo}{24}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Impostazione della gerarchia}{24}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Filtro T - Controllo motore Mirko}{25}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}Implementazione della legge di controllo}{26}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}Validazione con Processor In The Loop}{27}{subsubsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.3}Filtro T - Controllo motore Michele con Filtro T}{28}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {4.3.1}Validazione con Processor In The Loop}{29}{subsubsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.4}Filtro T - Sincronizzazione con Regolatore PI}{30}{subsection.4.4}%
+\contentsline {subsubsection}{\numberline {4.4.1}Validazione della gerarchia di controllo completa}{31}{subsubsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.5}Modello Indipendente - Controllo motore Mirko}{31}{subsection.4.5}%
+\contentsline {subsubsection}{\numberline {4.5.1}Implementazione della legge di controllo}{32}{subsubsection.4.5.1}%
+\contentsline {subsubsection}{\numberline {4.5.2}Validazione con Processor In The Loop}{33}{subsubsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.6}Modello Indipendente - Controllo motore Michele}{34}{subsection.4.6}%
+\contentsline {subsubsection}{\numberline {4.6.1}Validazione con Processor In The Loop}{34}{subsubsection.4.6.1}%
+\contentsline {subsection}{\numberline {4.7}Modello Indipendente - Sincronizzazione con Regolatore PI}{35}{subsection.4.7}%
+\contentsline {subsubsection}{\numberline {4.7.1}Validazione della gerarchia di controllo completa}{36}{subsubsection.4.7.1}%
+\contentsline {section}{\numberline {5}Hands on: Costruzione gerarchia di controllo e risultati sul sistema reale}{37}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Assegnazione riferimento}{38}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Impostazione file ioc da CubeMX}{39}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Risultati controllo MPC con filtro T}{39}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Risultati controllo MPC con modello indipendente}{41}{subsection.5.4}%
