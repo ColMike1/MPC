@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.7.22)  3 MAR 2026 19:28
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.7.22)  4 MAR 2026 10:00
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -413,7 +413,7 @@ LaTeX Warning: Label `fig:TfilterStep_mrk' multiply defined.
 LaTeX Warning: Label `fig:TfilterStepMiPilResult' multiply defined.
 
 
-LaTeX Warning: Label `fig:TfilterStep_mrk' multiply defined.
+LaTeX Warning: Label `fig:TfilterStepMiPilResult' multiply defined.
 
 )
 \openout1 = `Relazione.aux'.
@@ -515,17 +515,17 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 
 
 [3]
-<immagini/Cap1/traccia.png, id=99, 369.63094pt x 232.61906pt>
+<immagini/Cap1/traccia.png, id=101, 369.63094pt x 232.61906pt>
 File: immagini/Cap1/traccia.png Graphic file (type png)
 <use immagini/Cap1/traccia.png>
 Package pdftex.def Info: immagini/Cap1/traccia.png  used on input line 76.
 (pdftex.def)             Requested size: 117.00119pt x 73.63033pt.
-<immagini/Cap1/Motore.png, id=100, 234.8775pt x 197.98969pt>
+<immagini/Cap1/Motore.png, id=102, 234.8775pt x 197.98969pt>
 File: immagini/Cap1/Motore.png Graphic file (type png)
 <use immagini/Cap1/Motore.png>
 Package pdftex.def Info: immagini/Cap1/Motore.png  used on input line 85.
 (pdftex.def)             Requested size: 117.00119pt x 98.62602pt.
-<immagini/Cap1/Ruota.jpg, id=101, 963.6pt x 1284.8pt>
+<immagini/Cap1/Ruota.jpg, id=103, 963.6pt x 1284.8pt>
 File: immagini/Cap1/Ruota.jpg Graphic file (type jpg)
 <use immagini/Cap1/Ruota.jpg>
 Package pdftex.def Info: immagini/Cap1/Ruota.jpg  used on input line 91.
@@ -535,17 +535,17 @@ Package pdftex.def Info: immagini/Cap1/Ruota.jpg  used on input line 91.
 [4
 
  <./immagini/Cap1/traccia.png> <./immagini/Cap1/Motore.png>]
-<immagini/Cap1/Driver.png, id=112, 319.94531pt x 283.0575pt>
+<immagini/Cap1/Driver.png, id=114, 319.94531pt x 283.0575pt>
 File: immagini/Cap1/Driver.png Graphic file (type png)
 <use immagini/Cap1/Driver.png>
 Package pdftex.def Info: immagini/Cap1/Driver.png  used on input line 98.
 (pdftex.def)             Requested size: 117.00119pt x 103.51164pt.
-<immagini/Cap1/STM32.png, id=113, 213.04594pt x 250.68657pt>
+<immagini/Cap1/STM32.png, id=115, 213.04594pt x 250.68657pt>
 File: immagini/Cap1/STM32.png Graphic file (type png)
 <use immagini/Cap1/STM32.png>
 Package pdftex.def Info: immagini/Cap1/STM32.png  used on input line 104.
 (pdftex.def)             Requested size: 117.00119pt x 137.6753pt.
-<immagini/Cap1/STM+Driver.png, id=114, 208.52907pt x 277.78781pt>
+<immagini/Cap1/STM+Driver.png, id=116, 208.52907pt x 277.78781pt>
 File: immagini/Cap1/STM+Driver.png Graphic file (type png)
 <use immagini/Cap1/STM+Driver.png>
 Package pdftex.def Info: immagini/Cap1/STM+Driver.png  used on input line 106.
@@ -558,7 +558,7 @@ Overfull \hbox (32.08441pt too wide) in paragraph at lines 101--108
 
 
 [5 <./immagini/Cap1/Ruota.jpg> <./immagini/Cap1/Driver.png>]
-<immagini/Cap1/CubeMX.jpeg, id=122, 661.47125pt x 618.31pt>
+<immagini/Cap1/CubeMX.jpeg, id=124, 661.47125pt x 618.31pt>
 File: immagini/Cap1/CubeMX.jpeg Graphic file (type jpg)
 <use immagini/Cap1/CubeMX.jpeg>
 Package pdftex.def Info: immagini/Cap1/CubeMX.jpeg  used on input line 120.
@@ -568,12 +568,12 @@ Package pdftex.def Info: immagini/Cap1/CubeMX.jpeg  used on input line 120.
 [6 <./immagini/Cap1/STM32.png> <./immagini/Cap1/STM+Driver.png>]
 
 [7 <./immagini/Cap1/CubeMX.jpeg>]
-<immagini/Cap2/Speed_Mrk.png, id=137, 1110.39844pt x 715.92468pt>
+<immagini/Cap2/Speed_Mrk.png, id=139, 1110.39844pt x 715.92468pt>
 File: immagini/Cap2/Speed_Mrk.png Graphic file (type png)
 <use immagini/Cap2/Speed_Mrk.png>
 Package pdftex.def Info: immagini/Cap2/Speed_Mrk.png  used on input line 139.
 (pdftex.def)             Requested size: 272.99881pt x 176.00937pt.
-<immagini/Cap2/Tau_Mrk.png, id=138, 1129.97156pt x 711.4078pt>
+<immagini/Cap2/Tau_Mrk.png, id=140, 1129.97156pt x 711.4078pt>
 File: immagini/Cap2/Tau_Mrk.png Graphic file (type png)
 <use immagini/Cap2/Tau_Mrk.png>
 Package pdftex.def Info: immagini/Cap2/Tau_Mrk.png  used on input line 145.
@@ -581,7 +581,7 @@ Package pdftex.def Info: immagini/Cap2/Tau_Mrk.png  used on input line 145.
 
 
 [8 <./immagini/Cap2/Speed_Mrk.png>]
-<immagini/Cap2/Speed_Mi.png, id=145, 1121.69063pt x 716.6775pt>
+<immagini/Cap2/Speed_Mi.png, id=147, 1121.69063pt x 716.6775pt>
 File: immagini/Cap2/Speed_Mi.png Graphic file (type png)
 <use immagini/Cap2/Speed_Mi.png>
 Package pdftex.def Info: immagini/Cap2/Speed_Mi.png  used on input line 154.
@@ -597,7 +597,7 @@ Package pdftex.def Info: immagini/Cap2/Speed_Mi.png  used on input line 154.
 [12]
 
 [13]
-<immagini/Cap3/IndipModel.png, id=186, 471.26062pt x 274.77657pt>
+<immagini/Cap3/IndipModel.png, id=188, 471.26062pt x 274.77657pt>
 File: immagini/Cap3/IndipModel.png Graphic file (type png)
 <use immagini/Cap3/IndipModel.png>
 Package pdftex.def Info: immagini/Cap3/IndipModel.png  used on input line 344.
@@ -607,7 +607,7 @@ Package pdftex.def Info: immagini/Cap3/IndipModel.png  used on input line 344.
 [14 <./immagini/Cap3/IndipModel.png>]
 
 [15]
-<immagini/Cap3/RiseTime_motori.png, id=208, 1272.25313pt x 659.46375pt>
+<immagini/Cap3/RiseTime_motori.png, id=210, 1272.25313pt x 659.46375pt>
 File: immagini/Cap3/RiseTime_motori.png Graphic file (type png)
 <use immagini/Cap3/RiseTime_motori.png>
 Package pdftex.def Info: immagini/Cap3/RiseTime_motori.png  used on input line 419.
@@ -632,7 +632,7 @@ Overfull \hbox (20.14348pt too wide) in paragraph at lines 448--449
 [] []\OT1/cmr/bx/n/12 Fil-tro T[] \OT1/cmr/m/n/12 At-tra-ver-so il fi-le di si-mu-la-zio-ne $\OML/cmm/m/it/12 mpc[]simulate[]tfilt[]noconstraints\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 :::\OT1/cmr/m/n/12 )$
  []
 
-<immagini/Cap3/mi_tfilter_simulation_out.png, id=217, 1181.16281pt x 645.91313pt>
+<immagini/Cap3/mi_tfilter_simulation_out.png, id=219, 1181.16281pt x 645.91313pt>
 File: immagini/Cap3/mi_tfilter_simulation_out.png Graphic file (type png)
 <use immagini/Cap3/mi_tfilter_simulation_out.png>
 Package pdftex.def Info: immagini/Cap3/mi_tfilter_simulation_out.png  used on input line 460.
@@ -640,12 +640,12 @@ Package pdftex.def Info: immagini/Cap3/mi_tfilter_simulation_out.png  used on in
 
 
 [17 <./immagini/Cap3/mi_tfilter_simulation_out.png>]
-<immagini/Cap3/mi_tfilter_simulation_in.png, id=226, 1175.14032pt x 640.64343pt>
+<immagini/Cap3/mi_tfilter_simulation_in.png, id=228, 1175.14032pt x 640.64343pt>
 File: immagini/Cap3/mi_tfilter_simulation_in.png Graphic file (type png)
 <use immagini/Cap3/mi_tfilter_simulation_in.png>
 Package pdftex.def Info: immagini/Cap3/mi_tfilter_simulation_in.png  used on input line 476.
 (pdftex.def)             Requested size: 350.99762pt x 191.34404pt.
-<immagini/Cap3/mrk_tfilter_simulation_out.png, id=227, 1189.44376pt x 654.94687pt>
+<immagini/Cap3/mrk_tfilter_simulation_out.png, id=229, 1189.44376pt x 654.94687pt>
 File: immagini/Cap3/mrk_tfilter_simulation_out.png Graphic file (type png)
 <use immagini/Cap3/mrk_tfilter_simulation_out.png>
 Package pdftex.def Info: immagini/Cap3/mrk_tfilter_simulation_out.png  used on input line 493.
@@ -664,12 +664,12 @@ Overfull \hbox (100.65181pt too wide) in paragraph at lines 519--520
 [] []\OT1/cmr/bx/n/12 Mo-del-lo In-di-pen-den-te[] \OT1/cmr/m/n/12 At-tra-ver-so il fi-le di si-mu-la-zio-ne $\OML/cmm/m/it/12 imgpc[]tf[]simulate[]noconstraints\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 :::\OT1/cmr/m/n/12 )$
  []
 
-<immagini/Cap3/mi_indipModel_out.png, id=243, 1182.66844pt x 639.89063pt>
+<immagini/Cap3/mi_indipModel_out.png, id=245, 1182.66844pt x 639.89063pt>
 File: immagini/Cap3/mi_indipModel_out.png Graphic file (type png)
 <use immagini/Cap3/mi_indipModel_out.png>
 Package pdftex.def Info: immagini/Cap3/mi_indipModel_out.png  used on input line 532.
 (pdftex.def)             Requested size: 350.99762pt x 189.90848pt.
-<immagini/Cap3/mi_indipModel_in.png, id=244, 1182.66844pt x 647.41875pt>
+<immagini/Cap3/mi_indipModel_in.png, id=246, 1182.66844pt x 647.41875pt>
 File: immagini/Cap3/mi_indipModel_in.png Graphic file (type png)
 <use immagini/Cap3/mi_indipModel_in.png>
 Package pdftex.def Info: immagini/Cap3/mi_indipModel_in.png  used on input line 546.
@@ -677,7 +677,7 @@ Package pdftex.def Info: immagini/Cap3/mi_indipModel_in.png  used on input line 
 
 
 [20 <./immagini/Cap3/mi_indipModel_out.png>]
-<immagini/Cap3/mrk_indipModel_out.png, id=253, 1181.16281pt x 643.6547pt>
+<immagini/Cap3/mrk_indipModel_out.png, id=255, 1181.16281pt x 643.6547pt>
 File: immagini/Cap3/mrk_indipModel_out.png Graphic file (type png)
 <use immagini/Cap3/mrk_indipModel_out.png>
 Package pdftex.def Info: immagini/Cap3/mrk_indipModel_out.png  used on input line 564.
@@ -685,7 +685,7 @@ Package pdftex.def Info: immagini/Cap3/mrk_indipModel_out.png  used on input lin
 
 
 [21 <./immagini/Cap3/mi_indipModel_in.png> <./immagini/Cap3/mrk_indipModel_out.png>]
-<immagini/Cap3/mrk_indipModel_in.png, id=263, 1179.65718pt x 648.92438pt>
+<immagini/Cap3/mrk_indipModel_in.png, id=265, 1179.65718pt x 648.92438pt>
 File: immagini/Cap3/mrk_indipModel_in.png Graphic file (type png)
 <use immagini/Cap3/mrk_indipModel_in.png>
 Package pdftex.def Info: immagini/Cap3/mrk_indipModel_in.png  used on input line 578.
@@ -693,139 +693,170 @@ Package pdftex.def Info: immagini/Cap3/mrk_indipModel_in.png  used on input line
 
 
 [22 <./immagini/Cap3/mrk_indipModel_in.png>]
-<immagini/Cap4/schemaControlloGenerale.png, id=271, 997.47656pt x 636.12656pt>
+<immagini/Cap4/schemaControlloGenerale.png, id=273, 997.47656pt x 636.12656pt>
 File: immagini/Cap4/schemaControlloGenerale.png Graphic file (type png)
 <use immagini/Cap4/schemaControlloGenerale.png>
 Package pdftex.def Info: immagini/Cap4/schemaControlloGenerale.png  used on input line 607.
 (pdftex.def)             Requested size: 390.0pt x 248.70956pt.
-<immagini/Cap4/cross_coupling.png, id=273, 487.8225pt x 100.87688pt>
+<immagini/Cap4/ControlloreSinc.png, id=275, 1281.28688pt x 655.69969pt>
+File: immagini/Cap4/ControlloreSinc.png Graphic file (type png)
+<use immagini/Cap4/ControlloreSinc.png>
+Package pdftex.def Info: immagini/Cap4/ControlloreSinc.png  used on input line 622.
+(pdftex.def)             Requested size: 312.00119pt x 159.66232pt.
+
+
+[23 <./immagini/Cap4/schemaControlloGenerale.png>]
+<immagini/Cap4/cross_coupling.png, id=284, 487.8225pt x 100.87688pt>
 File: immagini/Cap4/cross_coupling.png Graphic file (type png)
 <use immagini/Cap4/cross_coupling.png>
-Package pdftex.def Info: immagini/Cap4/cross_coupling.png  used on input line 617.
+Package pdftex.def Info: immagini/Cap4/cross_coupling.png  used on input line 633.
 (pdftex.def)             Requested size: 272.99881pt x 56.4537pt.
-
-
-[23 <./immagini/Cap4/schemaControlloGenerale.png> <./immagini/Cap4/cross_coupling.png>]
-<immagini/Cap4/Tfilter_step_mrk.png, id=283, 725.71124pt x 502.12593pt>
+<immagini/Cap4/Tfilter_step_mrk.png, id=286, 725.71124pt x 502.12593pt>
 File: immagini/Cap4/Tfilter_step_mrk.png Graphic file (type png)
 <use immagini/Cap4/Tfilter_step_mrk.png>
-Package pdftex.def Info: immagini/Cap4/Tfilter_step_mrk.png  used on input line 634.
+Package pdftex.def Info: immagini/Cap4/Tfilter_step_mrk.png  used on input line 650.
 (pdftex.def)             Requested size: 272.99881pt x 188.89438pt.
-<immagini/Cap4/codiceTfilter_mrk.png, id=284, 742.27313pt x 473.51906pt>
+
+
+[24 <./immagini/Cap4/ControlloreSinc.png> <./immagini/Cap4/cross_coupling.png>]
+<immagini/Cap4/codiceTfilter_mrk.png, id=295, 742.27313pt x 473.51906pt>
 File: immagini/Cap4/codiceTfilter_mrk.png Graphic file (type png)
 <use immagini/Cap4/codiceTfilter_mrk.png>
-Package pdftex.def Info: immagini/Cap4/codiceTfilter_mrk.png  used on input line 643.
+Package pdftex.def Info: immagini/Cap4/codiceTfilter_mrk.png  used on input line 659.
 (pdftex.def)             Requested size: 272.99881pt x 174.15886pt.
 
 
-[24 <./immagini/Cap4/Tfilter_step_mrk.png>]
-
-[25 <./immagini/Cap4/codiceTfilter_mrk.png>]
+[25 <./immagini/Cap4/Tfilter_step_mrk.png> <./immagini/Cap4/codiceTfilter_mrk.png>]
 <immagini/Cap4/Tfilter_step_mrk_PIL.png, id=306, 1113.40968pt x 635.37375pt>
 File: immagini/Cap4/Tfilter_step_mrk_PIL.png Graphic file (type png)
 <use immagini/Cap4/Tfilter_step_mrk_PIL.png>
-Package pdftex.def Info: immagini/Cap4/Tfilter_step_mrk_PIL.png  used on input line 679.
+Package pdftex.def Info: immagini/Cap4/Tfilter_step_mrk_PIL.png  used on input line 695.
 (pdftex.def)             Requested size: 272.99881pt x 155.77942pt.
-
-
-Package caption Warning: \label without proper reference on input line 692.
-See the caption package documentation for explanation.
-
-
-LaTeX Warning: Reference `fig:TfilterStepMrkPilResult' on page 26 undefined on input line 686.
-
 <immagini/Cap4/Tfilter_step_mrk_PIL_result.png, id=308, 1297.84875pt x 639.89063pt>
 File: immagini/Cap4/Tfilter_step_mrk_PIL_result.png Graphic file (type png)
 <use immagini/Cap4/Tfilter_step_mrk_PIL_result.png>
-Package pdftex.def Info: immagini/Cap4/Tfilter_step_mrk_PIL_result.png  used on input line 691.
+Package pdftex.def Info: immagini/Cap4/Tfilter_step_mrk_PIL_result.png  used on input line 707.
 (pdftex.def)             Requested size: 350.99762pt x 173.04616pt.
-<immagini/Cap4/codiceTfilter_mi.png, id=310, 718.18312pt x 453.94594pt>
+
+
+[26 <./immagini/Cap4/Tfilter_step_mrk_PIL.png>]
+<immagini/Cap4/codiceTfilter_mi.png, id=323, 718.18312pt x 453.94594pt>
 File: immagini/Cap4/codiceTfilter_mi.png Graphic file (type png)
 <use immagini/Cap4/codiceTfilter_mi.png>
-Package pdftex.def Info: immagini/Cap4/codiceTfilter_mi.png  used on input line 706.
+Package pdftex.def Info: immagini/Cap4/codiceTfilter_mi.png  used on input line 722.
 (pdftex.def)             Requested size: 350.99762pt x 221.86053pt.
 
 
-[26 <./immagini/Cap4/Tfilter_step_mrk_PIL.png> <./immagini/Cap4/Tfilter_step_mrk_PIL_result.png>]
-<immagini/Cap4/Tfilter_step_mi_PIL_result.png, id=323, 1327.20844pt x 639.13782pt>
+[27 <./immagini/Cap4/Tfilter_step_mrk_PIL_result.png>]
+<immagini/Cap4/Tfilter_step_mi_PIL_result.png, id=333, 1327.20844pt x 639.13782pt>
 File: immagini/Cap4/Tfilter_step_mi_PIL_result.png Graphic file (type png)
 <use immagini/Cap4/Tfilter_step_mi_PIL_result.png>
-Package pdftex.def Info: immagini/Cap4/Tfilter_step_mi_PIL_result.png  used on input line 721.
+Package pdftex.def Info: immagini/Cap4/Tfilter_step_mi_PIL_result.png  used on input line 737.
 (pdftex.def)             Requested size: 350.99762pt x 169.02937pt.
 
 
-[27 <./immagini/Cap4/codiceTfilter_mi.png>]
-<immagini/Cap4/PIL_fullSinc.png, id=332, 891.33pt x 639.89063pt>
+[28 <./immagini/Cap4/codiceTfilter_mi.png> <./immagini/Cap4/Tfilter_step_mi_PIL_result.png>]
+<immagini/Cap4/PIL_fullSinc.png, id=343, 891.33pt x 639.89063pt>
 File: immagini/Cap4/PIL_fullSinc.png Graphic file (type png)
 <use immagini/Cap4/PIL_fullSinc.png>
-Package pdftex.def Info: immagini/Cap4/PIL_fullSinc.png  used on input line 733.
+Package pdftex.def Info: immagini/Cap4/PIL_fullSinc.png  used on input line 749.
 (pdftex.def)             Requested size: 350.99762pt x 251.97778pt.
-<immagini/Cap4/zoom_fullControl.png, id=334, 1107.38719pt x 633.11531pt>
+<immagini/Cap4/zoom_fullControl.png, id=345, 1107.38719pt x 633.11531pt>
 File: immagini/Cap4/zoom_fullControl.png Graphic file (type png)
 <use immagini/Cap4/zoom_fullControl.png>
-Package pdftex.def Info: immagini/Cap4/zoom_fullControl.png  used on input line 741.
+Package pdftex.def Info: immagini/Cap4/zoom_fullControl.png  used on input line 757.
 (pdftex.def)             Requested size: 312.00119pt x 178.37238pt.
 
 
-[28 <./immagini/Cap4/Tfilter_step_mi_PIL_result.png> <./immagini/Cap4/PIL_fullSinc.png>]
-<immagini/Cap4/PIL_fullControl_results.png, id=343, 1296.34312pt x 635.37375pt>
+[29 <./immagini/Cap4/PIL_fullSinc.png>]
+<immagini/Cap4/PIL_fullControl_results.png, id=354, 1296.34312pt x 635.37375pt>
 File: immagini/Cap4/PIL_fullControl_results.png Graphic file (type png)
 <use immagini/Cap4/PIL_fullControl_results.png>
-Package pdftex.def Info: immagini/Cap4/PIL_fullControl_results.png  used on input line 753.
+Package pdftex.def Info: immagini/Cap4/PIL_fullControl_results.png  used on input line 767.
 (pdftex.def)             Requested size: 312.00119pt x 152.91939pt.
-File: immagini/Cap4/Tfilter_step_mrk.png Graphic file (type png)
-<use immagini/Cap4/Tfilter_step_mrk.png>
-Package pdftex.def Info: immagini/Cap4/Tfilter_step_mrk.png  used on input line 767.
-(pdftex.def)             Requested size: 272.99881pt x 188.89438pt.
+<immagini/Cap4/immirko.png, id=356, 871.00406pt x 641.39626pt>
+File: immagini/Cap4/immirko.png Graphic file (type png)
+<use immagini/Cap4/immirko.png>
+Package pdftex.def Info: immagini/Cap4/immirko.png  used on input line 782.
+(pdftex.def)             Requested size: 272.99881pt x 201.03284pt.
 
 
-[29 <./immagini/Cap4/zoom_fullControl.png> <./immagini/Cap4/PIL_fullControl_results.png>]
+[30 <./immagini/Cap4/zoom_fullControl.png> <./immagini/Cap4/PIL_fullControl_results.png>]
 
-[30]
+LaTeX Warning: Reference `eq:4.78' on page 31 undefined on input line 790.
 
-[31]
+
+
+[31 <./immagini/Cap4/immirko.png>]
+<immagini/Cap4/PIL_mirko_IM.png, id=377, 1202.24156pt x 630.10406pt>
+File: immagini/Cap4/PIL_mirko_IM.png Graphic file (type png)
+<use immagini/Cap4/PIL_mirko_IM.png>
+Package pdftex.def Info: immagini/Cap4/PIL_mirko_IM.png  used on input line 817.
+(pdftex.def)             Requested size: 312.00119pt x 163.51552pt.
+<immagini/Cap4/PIL_mirkoIM_results.png, id=379, 1302.36563pt x 634.62094pt>
+File: immagini/Cap4/PIL_mirkoIM_results.png Graphic file (type png)
+<use immagini/Cap4/PIL_mirkoIM_results.png>
+Package pdftex.def Info: immagini/Cap4/PIL_mirkoIM_results.png  used on input line 827.
+(pdftex.def)             Requested size: 350.99762pt x 171.03038pt.
+<immagini/Cap4/codiceImMichele.png, id=381, 782.17218pt x 246.9225pt>
+File: immagini/Cap4/codiceImMichele.png Graphic file (type png)
+<use immagini/Cap4/codiceImMichele.png>
+Package pdftex.def Info: immagini/Cap4/codiceImMichele.png  used on input line 840.
+(pdftex.def)             Requested size: 350.99762pt x 110.80513pt.
+
+
+[32 <./immagini/Cap4/PIL_mirko_IM.png> <./immagini/Cap4/PIL_mirkoIM_results.png>]
+File: immagini/Cap4/Tfilter_step_mi_PIL_result.png Graphic file (type png)
+<use immagini/Cap4/Tfilter_step_mi_PIL_result.png>
+Package pdftex.def Info: immagini/Cap4/Tfilter_step_mi_PIL_result.png  used on input line 855.
+(pdftex.def)             Requested size: 350.99762pt x 169.02937pt.
+
+
+[33 <./immagini/Cap4/codiceImMichele.png>]
+
+[34]
 File: immagini/Cap1/CubeMX.jpeg Graphic file (type jpg)
 <use immagini/Cap1/CubeMX.jpeg>
-Package pdftex.def Info: immagini/Cap1/CubeMX.jpeg  used on input line 809.
+Package pdftex.def Info: immagini/Cap1/CubeMX.jpeg  used on input line 891.
 (pdftex.def)             Requested size: 195.0pt x 182.26778pt.
-<immagini/Cap5/Speed_T-filtro.png, id=362, 1047.915pt x 711.4078pt>
+<immagini/Cap5/Speed_T-filtro.png, id=403, 1047.915pt x 711.4078pt>
 File: immagini/Cap5/Speed_T-filtro.png Graphic file (type png)
 <use immagini/Cap5/Speed_T-filtro.png>
-Package pdftex.def Info: immagini/Cap5/Speed_T-filtro.png  used on input line 822.
+Package pdftex.def Info: immagini/Cap5/Speed_T-filtro.png  used on input line 904.
 (pdftex.def)             Requested size: 195.0pt x 132.37909pt.
-<immagini/Cap5/u_MPC_T-filtro.png, id=363, 1070.49937pt x 710.655pt>
+<immagini/Cap5/u_MPC_T-filtro.png, id=404, 1070.49937pt x 710.655pt>
 File: immagini/Cap5/u_MPC_T-filtro.png Graphic file (type png)
 <use immagini/Cap5/u_MPC_T-filtro.png>
-Package pdftex.def Info: immagini/Cap5/u_MPC_T-filtro.png  used on input line 824.
+Package pdftex.def Info: immagini/Cap5/u_MPC_T-filtro.png  used on input line 906.
 (pdftex.def)             Requested size: 195.0pt x 129.45218pt.
-<immagini/Cap5/U_Integrale_T-filtro.png, id=364, 1042.64531pt x 714.41907pt>
+<immagini/Cap5/U_Integrale_T-filtro.png, id=405, 1042.64531pt x 714.41907pt>
 File: immagini/Cap5/U_Integrale_T-filtro.png Graphic file (type png)
 <use immagini/Cap5/U_Integrale_T-filtro.png>
-Package pdftex.def Info: immagini/Cap5/U_Integrale_T-filtro.png  used on input line 826.
+Package pdftex.def Info: immagini/Cap5/U_Integrale_T-filtro.png  used on input line 908.
 (pdftex.def)             Requested size: 195.0pt x 133.6044pt.
 
 
-[32]
-<immagini/Cap5/Speed_IM.png, id=370, 1055.44313pt x 716.6775pt>
+[35]
+<immagini/Cap5/Speed_IM.png, id=411, 1055.44313pt x 716.6775pt>
 File: immagini/Cap5/Speed_IM.png Graphic file (type png)
 <use immagini/Cap5/Speed_IM.png>
-Package pdftex.def Info: immagini/Cap5/Speed_IM.png  used on input line 833.
+Package pdftex.def Info: immagini/Cap5/Speed_IM.png  used on input line 915.
 (pdftex.def)             Requested size: 195.0pt x 132.4083pt.
-<immagini/Cap5/u_MPC_IM.png, id=371, 1056.94875pt x 712.91344pt>
+<immagini/Cap5/u_MPC_IM.png, id=412, 1056.94875pt x 712.91344pt>
 File: immagini/Cap5/u_MPC_IM.png Graphic file (type png)
 <use immagini/Cap5/u_MPC_IM.png>
-Package pdftex.def Info: immagini/Cap5/u_MPC_IM.png  used on input line 835.
+Package pdftex.def Info: immagini/Cap5/u_MPC_IM.png  used on input line 917.
 (pdftex.def)             Requested size: 195.0pt x 131.52794pt.
-<immagini/Cap5/U_Integrale_IM.png, id=372, 1105.12875pt x 715.92468pt>
+<immagini/Cap5/U_Integrale_IM.png, id=413, 1105.12875pt x 715.92468pt>
 File: immagini/Cap5/U_Integrale_IM.png Graphic file (type png)
 <use immagini/Cap5/U_Integrale_IM.png>
-Package pdftex.def Info: immagini/Cap5/U_Integrale_IM.png  used on input line 837.
+Package pdftex.def Info: immagini/Cap5/U_Integrale_IM.png  used on input line 919.
 (pdftex.def)             Requested size: 195.0pt x 126.31555pt.
 
 
-[33 <./immagini/Cap5/Speed_T-filtro.png> <./immagini/Cap5/u_MPC_T-filtro.png> <./immagini/Cap5/U_Integrale_T-filtro.png>]
+[36 <./immagini/Cap5/Speed_T-filtro.png> <./immagini/Cap5/u_MPC_T-filtro.png> <./immagini/Cap5/U_Integrale_T-filtro.png>]
 
-[34 <./immagini/Cap5/Speed_IM.png> <./immagini/Cap5/u_MPC_IM.png> <./immagini/Cap5/U_Integrale_IM.png>] (Relazione.aux)
+[37 <./immagini/Cap5/Speed_IM.png> <./immagini/Cap5/u_MPC_IM.png> <./immagini/Cap5/U_Integrale_IM.png>] (Relazione.aux)
  ***********
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-07-11>
@@ -839,17 +870,17 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 19062 strings out of 468149
- 358848 string characters out of 5431082
- 750554 words of memory out of 5000000
- 47321 multiletter control sequences out of 15000+600000
+ 19119 strings out of 468149
+ 360478 string characters out of 5431082
+ 750898 words of memory out of 5000000
+ 47363 multiletter control sequences out of 15000+600000
  635764 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  89i,20n,93p,1417b,1206s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\miche\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/miche/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on Relazione.pdf (34 pages, 3055201 bytes).
+Output written on Relazione.pdf (37 pages, 3329173 bytes).
 PDF statistics:
- 589 PDF objects out of 1000 (max. 8388607)
- 137 named destinations out of 1000 (max. 500000)
- 474 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 640 PDF objects out of 1000 (max. 8388607)
+ 152 named destinations out of 1000 (max. 500000)
+ 507 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -27,18 +27,19 @@
 \contentsline {subsubsection}{\numberline {4.2.1}Implementazione della legge di controllo}{25}{subsubsection.4.2.1}%
 \contentsline {subsubsection}{\numberline {4.2.2}Validazione con Processor In The Loop}{26}{subsubsection.4.2.2}%
 \contentsline {subsection}{\numberline {4.3}Filtro T - Controllo motore Michele con Filtro T}{27}{subsection.4.3}%
-\contentsline {subsubsection}{\numberline {4.3.1}Validazione con Processor In The Loop}{27}{subsubsection.4.3.1}%
-\contentsline {subsection}{\numberline {4.4}Filtro T - Sincronizzazione con Regolatore PI}{28}{subsection.4.4}%
-\contentsline {subsubsection}{\numberline {4.4.1}Validazione della gerarchia di controllo completa}{29}{subsubsection.4.4.1}%
+\contentsline {subsubsection}{\numberline {4.3.1}Validazione con Processor In The Loop}{28}{subsubsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.4}Filtro T - Sincronizzazione con Regolatore PI}{29}{subsection.4.4}%
+\contentsline {subsubsection}{\numberline {4.4.1}Validazione della gerarchia di controllo completa}{30}{subsubsection.4.4.1}%
 \contentsline {subsection}{\numberline {4.5}Modello Indipendente - Controllo motore Mirko}{30}{subsection.4.5}%
-\contentsline {subsubsection}{\numberline {4.5.1}Validazione con Processor In The Loop}{30}{subsubsection.4.5.1}%
-\contentsline {subsection}{\numberline {4.6}Modello Indipendente - Controllo motore Michele con Filtro T}{30}{subsection.4.6}%
-\contentsline {subsubsection}{\numberline {4.6.1}Validazione con Processor In The Loop}{30}{subsubsection.4.6.1}%
-\contentsline {subsection}{\numberline {4.7}Modello Indipendente - Sincronizzazione con Regolatore PI}{30}{subsection.4.7}%
-\contentsline {subsubsection}{\numberline {4.7.1}Validazione della gerarchia di controllo completa}{31}{subsubsection.4.7.1}%
-\contentsline {section}{\numberline {5}Hands on: Costruzione gerarchia di controllo}{32}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Impostazione file ioc da CubeMX}{32}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Implementazione gerarchia di controllo con Filtro T}{32}{subsection.5.2}%
-\contentsline {subsubsection}{\numberline {5.2.1}Risultati}{33}{subsubsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.3}Implementazione gerarchia di controllo con Modello Indipendente}{33}{subsection.5.3}%
-\contentsline {subsection}{\numberline {5.4}Risultati}{34}{subsection.5.4}%
+\contentsline {subsubsection}{\numberline {4.5.1}Implementazione della legge di controllo}{31}{subsubsection.4.5.1}%
+\contentsline {subsubsection}{\numberline {4.5.2}Validazione con Processor In The Loop}{32}{subsubsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.6}Modello Indipendente - Controllo motore Michele}{33}{subsection.4.6}%
+\contentsline {subsubsection}{\numberline {4.6.1}Validazione con Processor In The Loop}{33}{subsubsection.4.6.1}%
+\contentsline {subsection}{\numberline {4.7}Modello Indipendente - Sincronizzazione con Regolatore PI}{34}{subsection.4.7}%
+\contentsline {subsubsection}{\numberline {4.7.1}Validazione della gerarchia di controllo completa}{34}{subsubsection.4.7.1}%
+\contentsline {section}{\numberline {5}Hands on: Costruzione gerarchia di controllo}{35}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Impostazione file ioc da CubeMX}{35}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Implementazione gerarchia di controllo con Filtro T}{35}{subsection.5.2}%
+\contentsline {subsubsection}{\numberline {5.2.1}Risultati}{36}{subsubsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.3}Implementazione gerarchia di controllo con Modello Indipendente}{36}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Risultati}{37}{subsection.5.4}%

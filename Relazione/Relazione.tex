@@ -610,7 +610,23 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
     \end{figure}
 
     In particolare, l'uscita dei due processi in $RPM$ (\textbf{1}) viene confrontata (\textbf{2}). La differenza di velocità viene passata
-    ad un regolatore da tarare (\textbf{3}). L'uscita di controllo di questo regolatore viene passata ad una funzione che attua il $cross-coupling$ tra le due velocità (\textbf{4}).
+    ad un regolatore (\textbf{3}) la cui funzione di trasferimento nel dominio continuo è
+
+
+    $$C(s) = \frac{78.03s + 1114}{s^{2} + 100s}$$
+
+    e il cui diagramma di Bode è mostrato in figura \ref{fig:BodeControl}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width= 0.8\linewidth]{immagini/Cap4/ControlloreSinc.png}
+        \caption{Diagramma di Bode del controllore sincronizzatore}
+        \label{fig:BodeControl}
+    \end{figure}
+
+    Il regolatore è un PI con un polo in 100, inserito per abbattere le oscillazione in alta frequenza.
+    
+    L'uscita di controllo di questo regolatore viene passata ad una funzione che attua il $cross-coupling$ tra le due velocità (\textbf{4}).
     Le uscite di questo blocco saranno i riferimenti da dare ai motori, come mostrato in figura \ref{fig:crossCoupling}. 
     \begin{figure}[H]
         \centering
@@ -627,7 +643,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \subsection{Filtro T - Controllo motore Mirko}
     
-    In figura \ref{fig:TfilterStep_mrk} è rappresentata la funzione che genera l'ingresso di controllo per il motore Mirko.
+    In figura \ref{fig:TfilterStep_mrk} è rappresentata la funzione Matlab dell'MPC con filtro T che genera l'ingresso di controllo per il motore Mirko.
 
     \begin{figure}[H]
         \centering
@@ -673,7 +689,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
 
     \subsubsection{Validazione con Processor In The Loop}
-    In figura \ref{fig:TfilterStepMrkPil} è mostrato lo schema PIL per la validazione del controllo del motore Mirko.
+    In figura \ref{fig:TfilterStepMrkPil} è mostrato lo schema PIL per la validazione del controllo MPC con filtro T del motore Mirko.
     \begin{figure}[H]
         \centering
         \includegraphics[width=0.7\linewidth]{immagini/Cap4/Tfilter_step_mrk_PIL.png}
@@ -683,14 +699,14 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
 
     La differenza tra l'azione di controllo del controllore in esecuzione dulla STM32F401 e l'azione di controllo del controllore in esecuzione sul PC è nulla,
-    come si evince dai risultati mostrati in figura \ref{fig:TfilterStepMrkPilResult}
+    come si evince dai risultati mostrati in figura \ref{fig:TfilterStepMrkPilResult}.
 
 
     \begin{figure}[H]
         \centering
         \includegraphics[width=0.9\linewidth]{immagini/Cap4/Tfilter_step_mrk_PIL_result.png}
-        \label{fig:TfilterStepMrkPilResult}
         \caption{PIL Tfilter Mrk Risultati}
+        \label{fig:TfilterStepMrkPilResult}
     \end{figure}
 
 
@@ -700,7 +716,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
     \subsection{Filtro T - Controllo motore Michele con Filtro T}
     Il controllo predittivo con filtro T per il motore Michele segue la stessa linea del controllo predittivo per il motore Mirko. In figura \ref{fig:TfilterStepMiPilResult} è 
-    mostrato il codice di controllo predittivo relativo al motore Michele.
+    mostrato il codice di controllo predittivo con filtro T relativo al motore Michele.
     \begin{figure}[H]
         \centering
         \includegraphics[width=0.9\linewidth]{immagini/Cap4/codiceTfilter_mi.png}
@@ -726,7 +742,7 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
   
 
     \subsection{Filtro T - Sincronizzazione con Regolatore PI}
-    Oltre ai singoli controlli, è stata eseguita la validazione PIL del ciclo di controllo completo, includendo il sincronizzatore, come mostrato in figura \ref{fullControl}.
+    Oltre ai singoli controlli MPC con filtro T, è stata eseguita la validazione PIL del ciclo di controllo completo, includendo il regolatore di sincronizzazione, come mostrato in figura \ref{fullControl}.
 
     \begin{figure}[H]
         \centering
@@ -743,8 +759,6 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
         \label{fig:zoom_fullControl}
     \end{figure}
 
-    Il controllore scelto per la sincronizzazione è un PI con polo in 100, in grado quindi di abbattere i rumori di misura.
-
     \subsubsection{Validazione della gerarchia di controllo completa}
     
     I risultati PIL relativi alla validazione della gerarchia di controllo completa è mostrata in figura \ref{validazioneFullControl}.
@@ -760,20 +774,88 @@ Sostituendo $\underrightarrow{y}_p(k+1)$ nella funzione di costo $J$ e attravers
 
 
     \subsection{Modello Indipendente - Controllo motore Mirko}
-    In figura \ref{fig:TfilterStep_mrk} è rappresentata la funzione che genera l'ingresso di controllo per il motore Mirko.
+    
+    In figura \ref{fig:immirko} è rappresentata la funzione Matlab dell'MPC con modello indipendente che genera l'ingresso di controllo per il motore Mirko.
 
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.7\linewidth]{immagini/Cap4/Tfilter_step_mrk.png}
-        \caption{Cross Coupling}
-        \label{fig:TfilterStep_mrk}
+        \includegraphics[width=0.7\linewidth]{immagini/Cap4/immirko.png}
+        \caption{Controllore modello indipendente Mirko}
+        \label{fig:immirko}
     \end{figure}
+
+\subsubsection{Implementazione della legge di controllo}
+    L'algoritmo di controllo basato su modello indipendente è stato tradotto in codice MATLAB tramite una funzione che calcola l'azione di
+     comando ottimale basandosi sulla separazione tra dinamica nominale e disturbo. La legge di controllo implementata segue i passi derivati
+     in precedenza \eqref{eq:4.78}. Il calcolo della variazione d'ingresso $\Delta u_k$ avviene secondo la seguente struttura logica:
+     \begin{enumerate}
+        \item \textbf{Aggiornamento dello stato interno:} Viene costruito il vettore delle uscite passate del modello nominale
+         $\underleftarrow{\mathbf{y}}_m(k)$ e il vettore delle variazioni d'ingresso passate $\Delta \underleftarrow{\mathbf{u}}_{k-1}$:
+         \begin{equation}
+            \text{y}_{\text{past\_vec}} = \begin{bmatrix} y_m(k) & y_m(k-1) \end{bmatrix}, \quad \Delta \text{u}_{\text{past\_vec}} = \Delta u_{k-1}
+         \end{equation}
+        
+        \item \textbf{Calcolo della legge di controllo esplicita:} L'azione di controllo viene determinata pesando il riferimento futuro 
+        $\mathbf{r}$, lo stato del modello e il termine di correzione dell'offset $\mathbf{d}_k$:
+        \begin{equation}
+            \Delta \mathbf{u}_{\text{full}} = P_r \mathbf{r} - N_k \text{y}_{\text{past\_vec}} - \check{D}_k \Delta \text{u}_{\text{past\_vec}}  + M_k \mathbf{d}_k
+         \end{equation}
+
+        \item \textbf{Strategia Receding Horizon e Saturazione:} Viene estratto solo il primo elemento del vettore dei movimenti ottimi
+         ($\Delta u = \Delta u_{\text{full}}(1)$). Per preservare l'integrità fisica dell'attuatore (il motore DC), è stato inserito un blocco 
+         di saturazione sull'ingresso finale $u_k$:
+         \begin{equation}
+            u_k = \min(u_{k-1} + \Delta u_k, 12)
+         \end{equation}
+    \end{enumerate}
+
     \subsubsection{Validazione con Processor In The Loop}
-    .....
-    \subsection{Modello Indipendente - Controllo motore Michele con Filtro T}
-    .....
+    In figura \ref{fig:PIL_imMirko} è mostrato lo schema PIL per la validazione del controllo MPC con modello indipendente del motore Mirko
+
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.8\linewidth]{immagini/Cap4/PIL_mirko_IM.png}
+        \caption{Schema PIL modello indipendente motore Mirko}
+        \label{fig:PIL_imMirko}
+    \end{figure}
+
+    La differenza tra l'azione di controllo del controllore in esecuzione dulla STM32F401 e l'azione di controllo del controllore in esecuzione sul PC è nulla,
+    come si evince dai risultati mostrati in figura \ref{fig:im_pilMirko_results}.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap4/PIL_mirkoIM_results.png}
+        \caption{PIL Tfilter Mrk Risultati}
+        \label{fig:im_pilMirko_results}
+    \end{figure}
+
+    
+
+    \subsection{Modello Indipendente - Controllo motore Michele}
+
+    Il controllo predittivo con modello indipendente per il motore Michele segue la stessa linea del controllo predittivo per il motore Mirko. In figura \ref{fig:codiceImmichele} è 
+    mostrato il codice di controllo predittivo con modello indipendente relativo al motore Michele.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap4/codiceImMichele.png}
+        \caption{Codice controllore Modello indipendente - motore Michele}
+        \label{fig:codiceImmichele}
+    \end{figure}
+
+    
     \subsubsection{Validazione con Processor In The Loop}
-    .....
+    Lo schema PIL del controllore predittivo del motore Michele è lo stesso della figura \ref{fig:PIL_imMirko} con la sola modifica che il controllore utilizzato è 
+    quello relativo al motore Michele.
+    
+    Anche in questo caso, la differenza tra l'azione di controllo del controllore in esecuzione dulla STM32F401 e l'azione di controllo del controllore
+    in esecuzione sul PC è nulla, come si evince dai risultati mostrati in figura \ref{fig:TfilterStepMiPilResult}
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\linewidth]{immagini/Cap4/Tfilter_step_mi_PIL_result.png}
+        \caption{PIL Tfilter Mi Risultati}
+        \label{fig:TfilterStepMiPilResult}
+    \end{figure}
     \subsection{Modello Indipendente - Sincronizzazione con Regolatore PI}
     .....
     \subsubsection{Validazione della gerarchia di controllo completa}
